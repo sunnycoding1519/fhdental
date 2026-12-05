@@ -1,5 +1,5 @@
 
-import React, { useState } from "react";
+import React from "react";
 import "./Contact.css";
 
 import heroImage from "../../assets/images/gallery/fh-reception-branding.png";
@@ -9,119 +9,64 @@ import {
   FaPhoneAlt,
   FaEnvelope,
   FaClock,
-  FaCheckCircle,
-  FaTimes,
   FaArrowRight,
-  FaTooth
+  FaTooth,
+  FaWhatsapp
 } from "react-icons/fa";
 
 function Contact() {
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [phone, setPhone] = useState("");
-  const [treatment, setTreatment] = useState("");
-  const [message, setMessage] = useState("");
+  const whatsappNumber = "919122266733";
 
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [showPopup, setShowPopup] = useState(false);
+  const whatsappMessage = encodeURIComponent(
+    "Hello, I would like to enquire about booking a dental appointment at F&H Aligners & Implant Dental Clinic. Please share the available appointment timings."
+  );
 
-  const submitForm = async (e) => {
-    e.preventDefault();
-
-    if (isSubmitting) return;
-
-    setIsSubmitting(true);
-
-    const data = {
-      name,
-      phone,
-      email,
-      treatment,
-      message
-    };
-
-    try {
-      const response = await fetch(
-        "https://script.google.com/macros/s/AKfycbxgw56ZdOxI31lKKWzsa-xmO6vaLQMmvIxlr7WZla5mCOe-UWXdCTCelO_Iaj4dYvxz/exec",
-        {
-          method: "POST",
-          body: JSON.stringify(data)
-        }
-      );
-
-      if (!response.ok) {
-        throw new Error("Form submission failed");
-      }
-
-      setShowPopup(true);
-
-      setName("");
-      setEmail("");
-      setPhone("");
-      setTreatment("");
-      setMessage("");
-
-    } catch (error) {
-      console.error("Error submitting form:", error);
-      alert("Something went wrong. Please try again.");
-    } finally {
-      setIsSubmitting(false);
-    }
-  };
+  const whatsappLink = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 
   return (
     <>
-      {/* =====================================
-              CINEMATIC CONTACT HERO
-      ====================================== */}
-{/* =====================================
-        PREMIUM CONTACT HERO
-====================================== */}
+      {/* PREMIUM CONTACT HERO */}
 
-<section
-  className="contact-hero"
-  style={{ backgroundImage: `url(${heroImage})` }}
-  aria-labelledby="contact-hero-heading"
->
-  <div className="contact-hero-overlay"></div>
-  <div className="contact-hero-glow"></div>
+      <section
+        className="contact-hero"
+        style={{ backgroundImage: `url(${heroImage})` }}
+        aria-labelledby="contact-hero-heading"
+      >
+        <div className="contact-hero-overlay"></div>
+        <div className="contact-hero-glow"></div>
 
-  <div className="contact-hero-content">
-    <span className="contact-eyebrow">
-      A BRANCH OF HAZRA DENTAL WELLNESS
-    </span>
+        <div className="contact-hero-content">
+          <span className="contact-eyebrow">
+            A BRANCH OF HAZRA DENTAL WELLNESS
+          </span>
 
-    <h1 id="contact-hero-heading">
-      Let's Begin Your
-      <br />
-      <span>Smile Journey.</span>
-    </h1>
+          <h1 id="contact-hero-heading">
+            Let's Begin Your
+            <br />
+            <span>Smile Journey.</span>
+          </h1>
 
-    <p>
-      Thoughtful dental care starts with a conversation.
-      Connect with our team to discuss your dental needs.
-    </p>
+          <p>
+            Thoughtful dental care starts with a conversation.
+            Connect with our team to discuss your dental needs.
+          </p>
 
-    <div className="contact-breadcrumb">
-      <span>Home</span>
-      <FaArrowRight />
-      <strong>Contact Us</strong>
-    </div>
-  </div>
+          <div className="contact-breadcrumb">
+            <span>Home</span>
+            <FaArrowRight />
+            <strong>Contact Us</strong>
+          </div>
+        </div>
 
-  <div className="contact-hero-bottom">
-    <span>F&H ALIGNERS & IMPLANT DENTAL CLINIC</span>
-    <span>JAMSHEDPUR, INDIA</span>
-  </div>
-</section>
+        <div className="contact-hero-bottom">
+          <span>F&H ALIGNERS & IMPLANT DENTAL CLINIC</span>
+          <span>JAMSHEDPUR, INDIA</span>
+        </div>
+      </section>
 
-
-      {/* =====================================
-                CONTACT SECTION
-      ====================================== */}
+      {/* CONTACT SECTION */}
 
       <section className="contact-section" id="contact">
-
         <div className="container">
 
           <div className="contact-heading">
@@ -137,10 +82,9 @@ function Contact() {
 
             <p>
               Have a question or considering a dental treatment?
-              Send us an enquiry and our team will get in touch.
+              Connect directly with our team on WhatsApp.
             </p>
           </div>
-
 
           <div className="contact-main-grid">
 
@@ -166,8 +110,9 @@ function Contact() {
                 </p>
               </div>
 
-
               <div className="contact-glass-info">
+
+                {/* CLINIC ADDRESS */}
 
                 <div className="contact-info-item">
                   <div className="contact-info-icon">
@@ -196,6 +141,8 @@ function Contact() {
 
                 <div className="contact-info-divider"></div>
 
+                {/* PHONE NUMBER */}
+
                 <div className="contact-info-item">
                   <div className="contact-info-icon">
                     <FaPhoneAlt />
@@ -212,6 +159,8 @@ function Contact() {
                 </div>
 
                 <div className="contact-info-divider"></div>
+
+                {/* EMAIL ADDRESS */}
 
                 <div className="contact-info-item">
                   <div className="contact-info-icon">
@@ -230,6 +179,8 @@ function Contact() {
 
                 <div className="contact-info-divider"></div>
 
+                {/* CLINIC SCHEDULE */}
+
                 <div className="contact-info-item">
                   <div className="contact-info-icon">
                     <FaClock />
@@ -239,192 +190,73 @@ function Contact() {
                     <span>CLINIC SCHEDULE</span>
                     <h4>Opening Information</h4>
 
-                    <p>
-                      Monday – Wednesday: 10 AM – 8 PM
-                    </p>
-
-                    <p>
-                      Friday – Saturday: 10 AM – 8 PM
-                    </p>
-
-                    <div className="contact-closed-status">
-                      <span className="closed-dot"></span>
-                      Thursday — CLOSED
-                    </div>
+                    <p>Monday – Thursday: 10 AM – 8 PM</p>
+                    <p>Friday – Saturday: 10 AM – 8 PM</p>
 
                     <p className="contact-hours-note">
-                      Please contact our team for appointment
-                      availability on other days.
+                      Please contact our team to confirm appointment availability.
                     </p>
                   </div>
                 </div>
 
               </div>
-
             </div>
 
+            {/* RIGHT: WHATSAPP ENQUIRY PANEL */}
 
-            {/* RIGHT: GLASSMORPHIC APPOINTMENT FORM */}
-
-            <div className="contact-form-panel">
+            <div className="contact-form-panel whatsapp-contact-panel">
 
               <div className="contact-form-heading">
-                <span>APPOINTMENT ENQUIRY</span>
+                <span>WHATSAPP APPOINTMENT ENQUIRY</span>
 
                 <h3>
-                  Tell Us How
+                  Let's Talk About
                   <br />
-                  We Can Help.
+                  Your Smile.
                 </h3>
 
                 <p>
-                  Fill in the details below and our team
-                  will get back to you.
+                  Skip the forms. Connect directly with our team
+                  on WhatsApp to discuss appointments and treatments.
                 </p>
               </div>
 
-              <form onSubmit={submitForm}>
+              <div className="whatsapp-contact-content">
 
-                <div className="contact-form-grid">
-
-                  <div className="contact-input-group">
-                    <label htmlFor="contact-name">
-                      Full Name *
-                    </label>
-
-                    <input
-                      id="contact-name"
-                      type="text"
-                      placeholder="Enter your full name"
-                      value={name}
-                      onChange={(e) => setName(e.target.value)}
-                      autoComplete="name"
-                      required
-                    />
-                  </div>
-
-
-                  <div className="contact-input-group">
-                    <label htmlFor="contact-phone">
-                      Phone Number *
-                    </label>
-
-                    <input
-                      id="contact-phone"
-                      type="tel"
-                      placeholder="Enter your phone number"
-                      value={phone}
-                      onChange={(e) => setPhone(e.target.value)}
-                      autoComplete="tel"
-                      required
-                    />
-                  </div>
-
-
-                  <div className="contact-input-group full-width">
-                    <label htmlFor="contact-email">
-                      Email Address
-                    </label>
-
-                    <input
-                      id="contact-email"
-                      type="email"
-                      placeholder="Enter your email address (optional)"
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      autoComplete="email"
-                    />
-                  </div>
-
-
-                  <div className="contact-input-group full-width">
-                    <label htmlFor="contact-treatment">
-                      Treatment of Interest *
-                    </label>
-
-                    <select
-                      id="contact-treatment"
-                      value={treatment}
-                      onChange={(e) => setTreatment(e.target.value)}
-                      required
-                    >
-                      <option value="" disabled>
-                        Select a treatment
-                      </option>
-
-                      <option value="Aligners">
-                        Clear Aligners / Invisalign
-                      </option>
-
-                      <option value="Implants">
-                        Dental Implants
-                      </option>
-
-                      <option value="General Checkup">
-                        General Dental Checkup
-                      </option>
-
-                      <option value="Cosmetic Dentistry">
-                        Cosmetic Dentistry
-                      </option>
-
-                      <option value="Other">
-                        Other Treatment
-                      </option>
-                    </select>
-                  </div>
-
-
-                  <div className="contact-input-group full-width">
-                    <label htmlFor="contact-message">
-                      Your Message *
-                    </label>
-
-                    <textarea
-                      id="contact-message"
-                      rows="4"
-                      placeholder="Tell us a little about your dental concerns..."
-                      value={message}
-                      onChange={(e) => setMessage(e.target.value)}
-                      required
-                    ></textarea>
-                  </div>
-
+                <div className="whatsapp-contact-icon">
+                  <FaWhatsapp />
                 </div>
 
+                <h4>Chat With Our Team</h4>
 
-                <button
-                  type="submit"
-                  disabled={isSubmitting}
-                  className="contact-submit-btn"
-                >
-                  {isSubmitting ? (
-                    <>
-                      <span className="spinner"></span>
-                      Sending Enquiry...
-                    </>
-                  ) : (
-                    <>
-                      Request an Appointment
-                      <FaArrowRight />
-                    </>
-                  )}
-                </button>
-
-                <p className="contact-form-note">
-                  Our team will contact you regarding your enquiry.
+                <p>
+                  Start a conversation with F&H Aligners & Implant
+                  Dental Clinic. Our team can help you with
+                  appointment enquiries and treatment information.
                 </p>
 
-              </form>
+                <a
+                  href={whatsappLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact-submit-btn whatsapp-submit-btn"
+                  aria-label="Chat with F&H Dental Clinic on WhatsApp"
+                >
+                  <FaWhatsapp />
+                  Chat on WhatsApp
+                  <FaArrowRight />
+                </a>
 
+                <span className="whatsapp-contact-note">
+                  Direct WhatsApp appointment enquiry
+                </span>
+
+              </div>
             </div>
 
           </div>
 
-
-          {/* =====================================
-                    GOOGLE MAP
-          ====================================== */}
+          {/* GOOGLE MAP */}
 
           <div className="contact-map-section">
 
@@ -447,58 +279,6 @@ function Contact() {
 
         </div>
       </section>
-
-
-      {/* =====================================
-                  SUCCESS POPUP
-      ====================================== */}
-
-      {showPopup && (
-        <div className="contact-modal-backdrop">
-
-          <div
-            className="contact-success-modal"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="contact-success-title"
-          >
-
-            <button
-              className="contact-close-modal"
-              onClick={() => setShowPopup(false)}
-              aria-label="Close success message"
-            >
-              <FaTimes />
-            </button>
-
-            <div className="contact-success-icon">
-              <FaCheckCircle />
-            </div>
-
-            <span>THANK YOU FOR CONTACTING US</span>
-
-            <h2 id="contact-success-title">
-              Enquiry Received!
-            </h2>
-
-            <p>
-              Your appointment request has been submitted.
-              Our team will contact you shortly to discuss
-              your enquiry.
-            </p>
-
-            <button
-              className="contact-modal-confirm"
-              onClick={() => setShowPopup(false)}
-            >
-              Continue <FaArrowRight />
-            </button>
-
-          </div>
-
-        </div>
-      )}
-
     </>
   );
 }

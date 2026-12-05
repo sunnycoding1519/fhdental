@@ -22,6 +22,9 @@ import directorImage from "../../assets/images/doctor2.jpg";
 import ClinicGallery from "../ClinicGallery/ClinicGallery";
 
 function Hero() {
+  const whatsappLink =
+    "https://wa.me/919122266733?text=Hello%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment%20at%20F%26H%20Aligners%20%26%20Implant%20Dental%20Clinic.";
+
   return (
     <>
       {/* =========================================================
@@ -76,14 +79,16 @@ function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.8 }}
           >
-            <Link
-              to="/contact"
+            <a
+              href={whatsappLink}
+              target="_blank"
+              rel="noopener noreferrer"
               className="hero-btn primary-btn"
               aria-label="Book a dental appointment at F&H Dental Clinic"
             >
               Book Appointment
               <FaArrowRight />
-            </Link>
+            </a>
 
             <a
               href="tel:+919122266733"
@@ -522,13 +527,15 @@ function Hero() {
             </div>
 
             <div className="director-buttons">
-              <Link
-                to="/contact"
+              <a
+                href={whatsappLink}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="director-btn"
               >
                 Book Appointment
                 <FaArrowRight />
-              </Link>
+              </a>
 
               <Link
                 to="/doctor"
