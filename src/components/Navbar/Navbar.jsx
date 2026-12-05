@@ -18,6 +18,13 @@ function Navbar() {
   const navigate = useNavigate();
   const location = useLocation();
 
+  // WhatsApp appointment link
+  const whatsappMessage = encodeURIComponent(
+    "Hello, I would like to book a dental appointment at F&H Aligners & Implant Dental Clinic. Please share the available appointment timings."
+  );
+
+  const whatsappLink = `https://wa.me/919122266733?text=${whatsappMessage}`;
+
   // Navbar scroll effect
   useEffect(() => {
     const handleScroll = () => {
@@ -153,23 +160,30 @@ function Navbar() {
             </NavLink>
 
             {/* Mobile Appointment Button */}
-            <Link
-              to="/contact"
+            <a
+              href={whatsappLink}
+              target="_blank"
+              rel="noopener noreferrer"
               className="book-btn mobile-drawer-btn"
               onClick={closeMenu}
             >
               <FaCalendarCheck />
               Book Appointment
-            </Link>
+            </a>
 
           </nav>
 
           {/* Right Side */}
           <div className="nav-right">
-            <Link to="/contact" className="book-btn desktop-btn">
+            <a
+              href={whatsappLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="book-btn desktop-btn"
+            >
               <FaCalendarCheck />
               Book Appointment
-            </Link>
+            </a>
 
             <button
               className="menu-icon"
