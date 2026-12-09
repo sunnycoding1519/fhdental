@@ -87,7 +87,7 @@ const Services = () => {
         {
           "@type": "ListItem",
           position: 8,
-          name: "Painless Dentistry and Comfortable Dental Care",
+          name: "Comfort-Focused Dental Care",
         },
         {
           "@type": "ListItem",
@@ -710,50 +710,7 @@ const Services = () => {
 
           {/* DOCTOR 1 */}
 
-          <div className="doctor-row">
-            <div className="doctor-image-wrapper">
-              <div className="doctor-image-bg-glow"></div>
-
-              <div className="doctor-image">
-                <img
-                  src={doctor1}
-                  alt="Dr. Hazra, Implantologist at F&H Dental Clinic in Jamshedpur"
-                  loading="lazy"
-                />
-
-                <div className="doctor-image-overlay"></div>
-              </div>
-            </div>
-
-            <div className="doctor-content">
-              <span className="specialty-badge">
-                Implantologist
-              </span>
-
-              <h3>Dr. Hazra</h3>
-
-              <h4>Implant Dentistry</h4>
-
-              <p>
-                Dr. Hazra is an implantologist focused on dental
-                implant treatment and tooth replacement, with
-                over <strong>10 years of experience</strong> in
-                dental implant surgical placement and restoration.
-                He helps patients understand implant-based options
-                for addressing missing teeth and restoring
-                everyday oral function.
-              </p>
-
-              <Link to="/doctor" className="doctor-btn">
-                <span>View Profile</span>
-                <FaArrowRight />
-              </Link>
-            </div>
-          </div>
-
-          {/* DOCTOR 2 */}
-
-          <div className="doctor-row reverse">
+         <div className="doctor-row reverse">
             <div className="doctor-image-wrapper">
               <div className="doctor-image-bg-glow"></div>
 
@@ -791,6 +748,49 @@ const Services = () => {
                 patient's smile goals, discussing suitable
                 treatment options and planning care with
                 attention to both dental health and aesthetics.
+              </p>
+
+              <Link to="/doctor" className="doctor-btn">
+                <span>View Profile</span>
+                <FaArrowRight />
+              </Link>
+            </div>
+          </div>
+
+          {/* DOCTOR 2 */}
+
+          <div className="doctor-row">
+            <div className="doctor-image-wrapper">
+              <div className="doctor-image-bg-glow"></div>
+
+              <div className="doctor-image">
+                <img
+                  src={doctor1}
+                  alt="Dr. Hazra, Implantologist at F&H Dental Clinic in Jamshedpur"
+                  loading="lazy"
+                />
+
+                <div className="doctor-image-overlay"></div>
+              </div>
+            </div>
+
+            <div className="doctor-content">
+              <span className="specialty-badge">
+                Implantologist
+              </span>
+
+              <h3>Dr. Hazra</h3>
+
+              <h4>Implant Dentistry</h4>
+
+              <p>
+                Dr. Hazra is an implantologist focused on dental
+                implant treatment and tooth replacement, with
+                over <strong>10 years of experience</strong> in
+                dental implant surgical placement and restoration.
+                He helps patients understand implant-based options
+                for addressing missing teeth and restoring
+                everyday oral function.
               </p>
 
               <Link to="/doctor" className="doctor-btn">

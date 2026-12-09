@@ -35,9 +35,9 @@ const faqData = [
       "Dental implant procedures are generally performed under local anesthesia to help keep patients comfortable. Some soreness or swelling may occur after treatment, which can usually be managed with appropriate aftercare and medication prescribed by your dentist."
   },
   {
-    question: "What is Painless Dentistry?",
+   question: "What is Comfort-Focused Dentistry?",
     answer:
-      "Painless dentistry generally refers to dental care focused on patient comfort, appropriate anesthesia and techniques that help reduce discomfort during treatment. At F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur, treatment options and pain-management approaches are discussed according to each patient's needs."
+  "Comfort-focused dentistry refers to dental care that prioritizes patient comfort through appropriate anesthesia, gentle techniques and clear communication. At F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur, treatment and pain-management options are discussed according to each patient's needs."
   },
   {
     question: "Is Root Canal Treatment painful?",

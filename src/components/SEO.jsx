@@ -30,24 +30,20 @@ const pageSEO = {
     description:
       "Explore dental treatments at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur, including dental implants, permanent tooth replacement, clear aligners, braces, veneers, teeth whitening and comfort-focused dental care.",
   },
-
-  "/doctor": {
-    title: "Meet Our Dental Specialists in Jamshedpur | F&H Dental Clinic",
-    description:
-      "Meet Dr. Hazra, Implantologist, and Dr. Fida, Invisalign Provider & Cosmetic Dentistry specialist at F&H Aligners & Implant Dental Clinic in Jamshedpur.",
-  },
-
-  "/faq": {
-    title: "Dental FAQs | F&H Aligners & Implant Dental Clinic",
-    description:
-      "Find answers about dental implants, permanent tooth replacement, clear aligners, veneers, teeth whitening, painless dentistry options and other dental treatments in Jamshedpur.",
-  },
-
-  "/contact": {
-    title: "Contact Dentist in Bistupur, Jamshedpur | F&H Dental Clinic",
-    description:
-      "Contact F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur to enquire about dental consultations, teeth replacement and available treatments.",
-  },
+"/doctor": {
+  title: "Meet Our Dental Specialists in Jamshedpur | F&H Dental Clinic",
+  description:
+    "Meet the dental specialists at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur, including Dr. Fida, Dr. Hazra, Dr. Vasan and Dr. Dutta, offering care across aligners, implant dentistry, orthodontics and oral surgery.",
+},
+"/faq": {
+  title: "Dental FAQs in Jamshedpur | F&H Dental Clinic",
+  description:
+    "Get answers to common questions about dental implants, clear aligners, braces, veneers, teeth whitening, root canal treatment and other dental services at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur.",
+},"/contact": {
+  title: "Contact F&H Dental Clinic in Bistupur, Jamshedpur",
+  description:
+    "Get in touch with F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur, to book a dental consultation or enquire about dental implants, aligners, braces and other dental treatments.",
+},
 };
 
 const treatmentSEO = {

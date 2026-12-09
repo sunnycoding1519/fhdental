@@ -56,7 +56,7 @@ function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            Advanced Dental Care
+            Dental Clinic in Jamshedpur
             <br />
             for <span>Confident Smiles.</span>
           </motion.h1>
@@ -260,17 +260,17 @@ function Hero() {
             </p>
           </div>
 
-          {/* PATIENT COMFORT / PAINLESS DENTISTRY */}
+          {/* PATIENT COMFORT / DENTAL CARE */}
 
           <div className="aligner-intro">
-            <h3>Comfort-Focused &amp; Painless Dentistry</h3>
+            <h3>Comfort-Focused Dental Care</h3>
 
             <p>
               We understand that some patients feel anxious about
               dental procedures. Our approach focuses on patient
               comfort, clear communication and appropriate
               pain-management options according to the treatment
-              required. If you are looking for painless dentistry
+              required. If you are looking for comfortable dental care
               in Jamshedpur, a consultation can help you understand
               the available procedures and ways to make your
               dental experience more comfortable.
@@ -634,7 +634,7 @@ function Hero() {
           <div className="dentist-right">
             <img
               src={doctor2}
-              alt="Dental doctors at F&H Aligners & Implant Dental Clinic in Jamshedpur"
+              alt="Dr. Fida at F&H Aligners & Implant Dental Clinic in Jamshedpur"
               loading="lazy"
             />
 

@@ -691,9 +691,9 @@ export default function WhyUs() {
                     Monday – Wednesday: 10 AM – 8 PM
                   </p>
 
-                  <p className="clinic-closed">
-                    Thursday: Closed
-                  </p>
+                  <p>
+  Thursday: 10 AM – 8 PM
+</p>
 
                   <p>
                     Friday – Saturday: 10 AM – 8 PM
