@@ -26,10 +26,10 @@ function Footer() {
               />
             </Link>
 
-            <p>
-              Advanced dental care, clear aligners and dental
-              implants for confident, healthy smiles.
-            </p>
+           <p>
+  Dental care, clear aligners and dental implants
+  for confident, healthy smiles in Jamshedpur.
+</p>
           </div>
 
           {/* Social Links */}

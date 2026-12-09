@@ -48,7 +48,7 @@ function Doctor() {
           <div className="doctor-card reverse">
 
             <div className="doctor-image">
-              <img src={doctor2} alt="Dr. Fida" />
+              <img src={doctor2} alt="Dr. Fida, Invisalign Provider and Cosmetic Dentistry Specialist" />
               <div className="image-border-deco"></div>
             </div>
 
@@ -106,7 +106,7 @@ function Doctor() {
           <div className="doctor-card">
 
             <div className="doctor-image">
-              <img src={doctor1} alt="Dr. Adreet Hazra" />
+              <img src={doctor1} alt="Dr. Adreet Hazra, Implantologist" />
               <div className="image-border-deco"></div>
             </div>
 
@@ -169,7 +169,7 @@ function Doctor() {
             <div className="doctor-image">
   <img
     src={drVasan}
-    alt="Dr. Vasan, Orthodontist"
+    alt="Dr. Vasan, Orthodontist at F&H Dental Clinic"
     className="doctor-vasan-photo"
   />
   <div className="image-border-deco"></div>
@@ -232,7 +232,7 @@ function Doctor() {
             <div className="doctor-image">
   <img
     src={drDutta}
-    alt="Dr. Dutta, Oral and Maxillofacial Surgeon"
+    alt="Dr. Dutta, Oral and Maxillofacial Surgeon at F&H Dental Clinic"
     className="doctor-dutta-photo"
   />
   <div className="image-border-deco"></div>
