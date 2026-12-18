@@ -16,6 +16,10 @@ import FAQ from "./pages/FAQ/FAQ";
 import Contact from "./pages/Contact/Contact";
 import Treatment from "./pages/Treatment/Treatment";
 
+// Blog Pages
+import Blog from "./pages/Blog/Blog";
+import BlogPost from "./pages/Blog/BlogPost";
+
 function App() {
   return (
     <BrowserRouter>
@@ -42,6 +46,10 @@ function App() {
 
         {/* Treatment Pages */}
         <Route path="/treatments/:slug" element={<Treatment />} />
+
+        {/* Blog Pages */}
+        <Route path="/blog" element={<Blog />} />
+        <Route path="/blog/:slug" element={<BlogPost />} />
 
         {/* Redirect unknown URLs */}
         <Route path="*" element={<Navigate to="/" replace />} />

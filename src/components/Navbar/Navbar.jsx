@@ -5,40 +5,105 @@ import {
   FaBars,
   FaTimes,
   FaCalendarCheck,
+  FaChevronDown,
 } from "react-icons/fa";
 
 import "./Navbar.css";
 import logo from "../../assets/images/logooo.png";
 
+const treatmentGroups = [
+  {
+    title: "General Dental Care",
+    items: [
+      { name: "General Dental Check-up", path: "/services" },
+      { name: "Dental Consultation", path: "/services" },
+      { name: "Teeth Cleaning & Polishing", path: "/services" },
+      { name: "Gum Disease Treatment", path: "/services" },
+      { name: "Toothache & Sensitivity Treatment", path: "/services" },
+      { name: "Preventive Dental Care", path: "/services" },
+    ],
+  },
+  {
+    title: "Dental Restoration & Rehabilitation",
+    items: [
+      { name: "Full Mouth Rehabilitation", path: "/services" },
+      { name: "Dental Fillings", path: "/services" },
+      { name: "Dental Crowns & Bridges", path: "/services" },
+      { name: "Tooth Restoration", path: "/services" },
+      { name: "Dentures", path: "/services" },
+      { name: "Tooth Replacement", path: "/services" },
+    ],
+  },
+  {
+    title: "Dental Implants",
+    items: [
+      { name: "Dental Implants", path: "/treatments/dental-implants-jamshedpur" },
+      { name: "Single Tooth Implants", path: "/treatments/dental-implants-jamshedpur" },
+      { name: "Multiple Dental Implants", path: "/treatments/dental-implants-jamshedpur" },
+      { name: "Full Mouth Dental Implants", path: "/treatments/dental-implants-jamshedpur" },
+    ],
+  },
+  {
+    title: "Orthodontics & Teeth Alignment",
+    items: [
+      { name: "Clear Aligners", path: "/treatments/clear-aligners-jamshedpur" },
+      { name: "Invisalign", path: "/treatments/clear-aligners-jamshedpur" },
+      { name: "Dental Braces", path: "/treatments/dental-braces-jamshedpur" },
+      { name: "Teeth Alignment", path: "/treatments/clear-aligners-jamshedpur" },
+    ],
+  },
+  {
+    title: "Cosmetic Dentistry",
+    items: [
+      { name: "Cosmetic Dentistry", path: "/treatments/cosmetic-dentistry-jamshedpur" },
+      { name: "Teeth Whitening", path: "/treatments/teeth-whitening-jamshedpur" },
+      { name: "Dental Veneers", path: "/treatments/dental-veneers-jamshedpur" },
+      { name: "Smile Makeover", path: "/treatments/smile-makeover-jamshedpur" },
+      { name: "Smile Designing", path: "/treatments/smile-makeover-jamshedpur" },
+    ],
+  },
+  {
+    title: "Root Canal & Tooth Preservation",
+    items: [
+      { name: "Root Canal Treatment", path: "/treatments/root-canal-treatment-jamshedpur" },
+      { name: "Re-root Canal Treatment", path: "/treatments/root-canal-treatment-jamshedpur" },
+      { name: "Broken or Chipped Tooth Treatment", path: "/services" },
+    ],
+  },
+  {
+    title: "Oral Surgery & Specialized Care",
+    items: [
+      { name: "Tooth Extraction", path: "/services" },
+      { name: "Wisdom Tooth Removal", path: "/services" },
+      { name: "Oral Surgery", path: "/services" },
+      { name: "Laser Dentistry", path: "/services" },
+      { name: "Pediatric Dental Care", path: "/services" },
+    ],
+  },
+];
+
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scroll, setScroll] = useState(false);
   const [galleryActive, setGalleryActive] = useState(false);
+  const [treatmentOpen, setTreatmentOpen] = useState(false);
 
   const navigate = useNavigate();
   const location = useLocation();
 
-  // WhatsApp appointment link
   const whatsappMessage = encodeURIComponent(
     "Hello, I would like to book a dental appointment at F&H Aligners & Implant Dental Clinic. Please share the available appointment timings."
   );
 
   const whatsappLink = `https://wa.me/919122266733?text=${whatsappMessage}`;
 
-  // Navbar scroll effect
   useEffect(() => {
-    const handleScroll = () => {
-      setScroll(window.scrollY > 40);
-    };
+    const handleScroll = () => setScroll(window.scrollY > 40);
 
     window.addEventListener("scroll", handleScroll);
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Scroll to Gallery after navigation
   useEffect(() => {
     if (location.pathname === "/" && location.hash === "#gallery") {
       const frame = requestAnimationFrame(() => {
@@ -52,22 +117,16 @@ function Navbar() {
     }
   }, [location.pathname, location.hash]);
 
-  // Detect when Gallery section is visible
   useEffect(() => {
     setGalleryActive(false);
 
-    if (location.pathname !== "/") {
-      return;
-    }
+    if (location.pathname !== "/") return;
 
     const gallerySection = document.getElementById("gallery");
-
     if (!gallerySection) return;
 
     const observer = new IntersectionObserver(
-      ([entry]) => {
-        setGalleryActive(entry.isIntersecting);
-      },
+      ([entry]) => setGalleryActive(entry.isIntersecting),
       {
         rootMargin: "-120px 0px -45% 0px",
         threshold: 0,
@@ -75,17 +134,19 @@ function Navbar() {
     );
 
     observer.observe(gallerySection);
+    return () => observer.disconnect();
+  }, [location.pathname]);
 
-    return () => {
-      observer.disconnect();
-    };
+  useEffect(() => {
+    setMenuOpen(false);
+    setTreatmentOpen(false);
   }, [location.pathname]);
 
   const closeMenu = () => {
     setMenuOpen(false);
+    setTreatmentOpen(false);
   };
 
-  // Gallery navigation from any page
   const handleGalleryClick = (event) => {
     event.preventDefault();
     closeMenu();
@@ -105,15 +166,12 @@ function Navbar() {
       <div
         className={`nav-overlay ${menuOpen ? "show-overlay" : ""}`}
         onClick={closeMenu}
-      ></div>
+      />
 
       <header className={`navbar ${scroll ? "scrolled" : ""}`}>
         <div className="container nav-container">
-
-          {/* Logo */}
           <Link to="/" className="logo" onClick={closeMenu}>
             <img src={logo} alt="F&H Aligners & Implant Logo" />
-
             <div className="logo-content">
               <h2>F&amp;H</h2>
               <span>Aligners &amp; Implant</span>
@@ -121,17 +179,8 @@ function Navbar() {
             </div>
           </Link>
 
-          {/* Navigation Menu */}
           <nav className={`nav-menu ${menuOpen ? "active" : ""}`}>
-
-            <NavLink
-              to="/"
-              end
-              onClick={closeMenu}
-              className={({ isActive }) =>
-                isActive && !galleryActive ? "active" : ""
-              }
-            >
+            <NavLink to="/" end onClick={closeMenu}>
               Home
             </NavLink>
 
@@ -143,10 +192,70 @@ function Navbar() {
               Services
             </NavLink>
 
+            {/* Treatments Dropdown */}
+            <div
+              className={`treatment-nav ${
+                treatmentOpen ? "treatment-open" : ""
+              }`}
+            >
+              <button
+                type="button"
+                className="treatment-toggle"
+                aria-expanded={treatmentOpen}
+                onClick={() => setTreatmentOpen(!treatmentOpen)}
+              >
+                Treatments
+                <FaChevronDown />
+              </button>
+
+              <div className="treatment-dropdown">
+                <div className="treatment-dropdown-header">
+                  <span>OUR DENTAL TREATMENTS</span>
+                  <h3>Complete Dental Care</h3>
+                  <p>Explore our dental treatment categories.</p>
+                </div>
+
+                <div className="treatment-grid">
+                  {treatmentGroups.map((group) => (
+                    <div className="treatment-group" key={group.title}>
+                      <h4>{group.title}</h4>
+
+                      {group.items.map((item) => (
+                        <Link
+                          key={item.name}
+                          to={item.path}
+                          onClick={closeMenu}
+                        >
+                          {item.name}
+                        </Link>
+                      ))}
+                    </div>
+                  ))}
+                </div>
+
+                <Link
+                  to="/services"
+                  className="all-treatments-link"
+                  onClick={closeMenu}
+                >
+                  Explore All Services →
+                </Link>
+              </div>
+            </div>
+
             <NavLink to="/doctor" onClick={closeMenu}>
               Doctors
             </NavLink>
+            <NavLink to="/faq" onClick={closeMenu}>
+  FAQs
+</NavLink>
 
+            {/* Blog */}
+            <NavLink to="/blog" onClick={closeMenu}>
+              Blog
+            </NavLink>
+
+            {/* Gallery */}
             <a
               href="/#gallery"
               className={galleryActive ? "gallery-active" : ""}
@@ -170,11 +279,10 @@ function Navbar() {
               <FaCalendarCheck />
               Book Appointment
             </a>
-
           </nav>
 
-          {/* Right Side */}
           <div className="nav-right">
+            {/* Desktop Appointment Button */}
             <a
               href={whatsappLink}
               target="_blank"
@@ -194,7 +302,6 @@ function Navbar() {
               {menuOpen ? <FaTimes /> : <FaBars />}
             </button>
           </div>
-
         </div>
       </header>
     </>

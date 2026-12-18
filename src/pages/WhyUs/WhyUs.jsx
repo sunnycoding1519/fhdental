@@ -40,7 +40,7 @@ export default function WhyUs() {
             <span>ABOUT F&amp;H DENTAL CLINIC</span>
 
             <p className="branch-identity">
-              A BRANCH OF HAZRA DENTAL WELLNESS
+              A BRANCH OF DR. HAZRA'S DENTAL WELLNESS
             </p>
 
             <motion.h1
@@ -624,7 +624,7 @@ export default function WhyUs() {
             <div className="about-cta-content">
 
               <span>
-                A BRANCH OF HAZRA DENTAL WELLNESS
+                A BRANCH OF DR. HAZRA'S DENTAL WELLNESS
               </span>
 
               <h2>
@@ -673,7 +673,7 @@ export default function WhyUs() {
                 </h3>
 
                 <p>
-                  A Branch of Hazra Dental Wellness
+                  A Branch of Dr. Hazra's Dental Wellness
                 </p>
 
                 <p>
@@ -700,7 +700,7 @@ export default function WhyUs() {
                   </p>
 
                   <p>
-                    Sunday: Closed
+                    Sunday: 11 AM – 6 PM
                   </p>
 
                 </div>

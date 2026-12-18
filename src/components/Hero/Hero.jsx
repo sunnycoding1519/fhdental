@@ -8,6 +8,8 @@ import {
   FaTeeth,
   FaMagic,
   FaClinicMedical,
+  FaStar,
+  FaQuoteLeft,
 } from "react-icons/fa";
 
 import { Link } from "react-router-dom";
@@ -24,6 +26,57 @@ import ClinicGallery from "../ClinicGallery/ClinicGallery";
 function Hero() {
   const whatsappLink =
     "https://wa.me/919122266733?text=Hello%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment%20at%20F%26H%20Aligners%20%26%20Implant%20Dental%20Clinic.";
+
+  const patientReviews = [
+    {
+      name: "Prakriti Kumari",
+      initials: "PK",
+      date: "A month ago",
+      review:
+        "One of the best dental clinics in Jamshedpur. Professional doctors, well-maintained interiors, and excellent patient care.",
+    },
+    {
+      name: "R Sagar Jha",
+      initials: "RS",
+      date: "2 days ago",
+      review: "Really best dentists of the town.",
+    },
+    {
+      name: "Tanisha Thapa",
+      initials: "TT",
+      date: "2 days ago",
+      review:
+        "Best Dental Clinic Of Jamshedpur. I really liked the entire treatment.",
+    },
+    {
+      name: "Teddy Pathak",
+      initials: "TP",
+      date: "A week ago",
+      review:
+        "Had a good experience at the clinic. The doctors explained the treatment clearly, and the staff were polite and helpful. The overall experience was comfortable and professional.",
+    },
+    {
+      name: "Rithvik Sharma",
+      initials: "RS",
+      date: "A week ago",
+      review:
+        "The doctors are polite and explain the procedure of treatment nicely. As well as the staffs are coordinating. Must Recommend!",
+    },
+    {
+      name: "Nikhil Kongari",
+      initials: "NK",
+      date: "A week ago",
+      review:
+        "Digitally equipped, you know the smile before even the treatment starts.",
+    },
+    {
+      name: "Kshitiz",
+      initials: "K",
+      date: "4 months ago",
+      review:
+        "I had a great experience with both my tooth extraction and Invisalign treatment here. Both ma’am and sir are extremely friendly, kind, and genuinely caring towards their patients. They made sure I was comfortable throughout the treatment…",
+    },
+  ];
 
   return (
     <>
@@ -56,7 +109,7 @@ function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            Dental Clinic in Jamshedpur
+            Best Dental Clinic in Jamshedpur
             <br />
             for <span>Confident Smiles.</span>
           </motion.h1>
@@ -66,11 +119,11 @@ function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.8 }}
           >
-            Experience personalized dental care at F&H Aligners
-            & Implant Dental Clinic in Bistupur, Jamshedpur, with
-            clear aligners, dental implants, permanent tooth
-            replacement, teeth whitening, veneers and modern
-            cosmetic and restorative treatments.
+            Looking for a dentist in Jamshedpur? Visit F&H Aligners
+            & Implant Dental Clinic in Bistupur for personalized
+            dental care, including dental implants, clear aligners,
+            Invisalign, braces, teeth whitening, veneers and
+            cosmetic and restorative dentistry.
           </motion.p>
 
           <motion.div
@@ -222,14 +275,14 @@ function Hero() {
             </span>
 
             <h2 id="treatments-heading">
-              Advanced Dental
-              <span> Treatments</span>
+              Dental
+              <span> Treatments & Services</span>
             </h2>
 
             <p>
               Explore personalized dental treatments at F&H
               Aligners & Implant Dental Clinic in Bistupur,
-              Jamshedpur. Our team provides modern solutions for
+              Jamshedpur. Our team provides treatment options for
               smile correction, permanent tooth replacement,
               oral health and cosmetic dental care.
             </p>
@@ -320,6 +373,52 @@ function Hero() {
               <Link
                 to="/treatments/dental-implants-jamshedpur"
                 aria-label="Learn more about dental implants and permanent tooth replacement"
+              >
+                Learn More
+                <FaArrowRight />
+              </Link>
+            </article>
+
+            {/* DENTAL BRACES */}
+
+            <article className="treatment-card">
+              <div className="treatment-icon">
+                <FaTeeth />
+              </div>
+
+              <h3>Dental Braces</h3>
+
+              <p>
+                Orthodontic treatment options designed to address
+                teeth alignment, spacing and selected bite concerns.
+              </p>
+
+              <Link
+                to="/treatments/dental-braces-jamshedpur"
+                aria-label="Learn more about dental braces in Jamshedpur"
+              >
+                Learn More
+                <FaArrowRight />
+              </Link>
+            </article>
+
+            {/* ROOT CANAL TREATMENT */}
+
+            <article className="treatment-card">
+              <div className="treatment-icon">
+                <FaTooth />
+              </div>
+
+              <h3>Root Canal Treatment</h3>
+
+              <p>
+                Treatment to address infection or damage inside a
+                tooth and help preserve the natural tooth where possible.
+              </p>
+
+              <Link
+                to="/treatments/root-canal-treatment-jamshedpur"
+                aria-label="Learn more about root canal treatment in Jamshedpur"
               >
                 Learn More
                 <FaArrowRight />
@@ -508,10 +607,11 @@ function Hero() {
             </p>
 
             <p>
-              Whether you are considering clear aligners, dental
-              implants, smile designing, oral and maxillofacial
-              surgery or zirconia restorations, our commitment
-              remains focused on personalized dental care.
+              Whether you are considering Invisalign, clear aligners,
+              dental braces, dental implants, smile designing,
+              root canal treatment or oral and maxillofacial surgery,
+              our commitment remains focused on personalized
+              dental care and helping you understand your treatment options.
             </p>
 
             <div className="director-sign">
@@ -617,9 +717,12 @@ function Hero() {
 
             <p>
               Looking for a dentist in Jamshedpur? F&H Aligners &
-              Implant Dental Clinic in Bistupur provides
-              personalized care for routine, cosmetic, orthodontic,
-              implant and advanced dental treatments.
+              Implant Dental Clinic in Bistupur brings together
+              dental specialists in orthodontics, implant dentistry,
+              cosmetic dentistry and oral surgery. Our team includes
+              an orthodontist and an oral and maxillofacial surgeon,
+              offering personalized consultations for routine,
+              restorative and specialized dental treatments.
             </p>
 
             <Link
@@ -638,8 +741,6 @@ function Hero() {
               loading="lazy"
             />
 
-            {/* VERIFIED EXPERIENCE BADGE - RETAINED */}
-
             <div className="experience-card">
               <div className="exp-icon">
                 <FaClinicMedical />
@@ -653,6 +754,131 @@ function Hero() {
           </div>
         </div>
       </section>
+
+{/* =========================================================
+    GOOGLE PATIENT REVIEWS
+========================================================== */}
+
+<section
+  className="reviews-section"
+  aria-labelledby="reviews-heading"
+>
+  <div className="container">
+
+    {/* SECTION HEADING */}
+
+    <div className="reviews-heading">
+      <span className="section-tag">
+        PATIENT EXPERIENCES
+      </span>
+
+      <h2 id="reviews-heading">
+        Smiles That Speak
+        <span> for Themselves</span>
+      </h2>
+
+      <p>
+        Read genuine feedback shared by patients about
+        their experiences at F&amp;H Aligners &amp; Implant
+        Dental Clinic.
+      </p>
+    </div>
+
+    {/* GOOGLE RATING */}
+
+    <div className="reviews-rating">
+      <div className="reviews-google-mark">
+        <span className="google-g">G</span>
+        <span>Google Reviews</span>
+      </div>
+
+      <div className="reviews-rating-score">
+        <strong>5.0</strong>
+
+        <div
+          className="review-stars"
+          aria-label="5 out of 5 stars"
+        >
+          {[1, 2, 3, 4, 5].map((star) => (
+            <FaStar key={star} />
+          ))}
+        </div>
+
+        <span>Based on 49 Google reviews</span>
+      </div>
+    </div>
+
+    {/* CONTINUOUS REVIEW SLIDER */}
+
+    <div className="reviews-slider">
+      <div className="reviews-track">
+
+        {[...patientReviews, ...patientReviews].map(
+          (item, index) => (
+            <article
+              className="review-card"
+              key={`${item.name}-${index}`}
+            >
+
+              {/* REVIEWER DETAILS */}
+
+              <div className="review-card-top">
+                <div className="review-avatar">
+                  {item.initials}
+                </div>
+
+                <div className="review-person">
+                  <h3>{item.name}</h3>
+                  <span>{item.date}</span>
+                </div>
+
+                <span className="review-google">G</span>
+              </div>
+
+              {/* STAR RATING */}
+
+              <div className="review-card-stars">
+                {[1, 2, 3, 4, 5].map((star) => (
+                  <FaStar key={star} />
+                ))}
+              </div>
+
+              {/* REVIEW CONTENT */}
+
+              <FaQuoteLeft className="review-quote-icon" />
+
+              <p className="review-text">
+                {item.review}
+              </p>
+
+              <span className="review-source">
+                Google Review
+              </span>
+
+            </article>
+          )
+        )}
+
+      </div>
+    </div>
+
+    {/* VIEW ALL REVIEWS */}
+
+    <div className="reviews-footer">
+      <a
+        href="https://maps.app.goo.gl/BM2AaqicsUFF4cAu6"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="reviews-btn reviews-primary-btn"
+      >
+        View All Google Reviews
+        <FaArrowRight />
+      </a>
+    </div>
+
+  </div>
+</section>
+
 
       {/* =========================================================
           INSIDE F&H - CLINIC GALLERY

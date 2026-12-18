@@ -15,11 +15,10 @@ import "./Services.css";
 /* Hero Image */
 import hero from "../../assets/images/Modern Dental Clinic with Blue Chair.png";
 
-/* Category Images — Actual F&H Clinic Interior */
+/* Category Images */
 import category1 from "../../assets/images/gallery/clinic-treatment-room-03.png";
 import category2 from "../../assets/images/gallery/clinic-treatment-room-04.png";
 import category3 from "../../assets/images/gallery/fh-reception-branding.png";
-
 
 /* Doctor Images */
 import doctor1 from "../../assets/images/doctor1.jpg";
@@ -27,7 +26,7 @@ import doctor2 from "../../assets/images/doctor2.jpg";
 
 const Services = () => {
   /* =========================================================
-     SERVICE PAGE STRUCTURED DATA
+     SERVICES PAGE STRUCTURED DATA
   ========================================================== */
 
   useEffect(() => {
@@ -40,69 +39,73 @@ const Services = () => {
     }
 
     const schema = document.createElement("script");
+
     schema.id = schemaId;
     schema.type = "application/ld+json";
 
     schema.textContent = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "ItemList",
-      name: "Dental Services at F&H Aligners & Implant Dental Clinic",
-      url: "https://fhalignersanddentalclinic.com/services",
-      itemListElement: [
+      "name":
+        "Dental Services at F&H Aligners & Implant Dental Clinic",
+      "url":
+        "https://fhalignersanddentalclinic.com/services",
+      "numberOfItems": 11,
+      "itemListElement": [
         {
           "@type": "ListItem",
-          position: 1,
-          name: "Dental Implants and Permanent Tooth Replacement",
+          "position": 1,
+          "name": "Dental Implants and Tooth Replacement",
         },
         {
           "@type": "ListItem",
-          position: 2,
-          name: "Clear Aligners and Invisalign",
+          "position": 2,
+          "name": "Clear Aligners and Invisalign",
         },
         {
           "@type": "ListItem",
-          position: 3,
-          name: "Dental Braces",
+          "position": 3,
+          "name": "Dental Braces and Orthodontics",
         },
         {
           "@type": "ListItem",
-          position: 4,
-          name: "Smile Makeover and Smile Designing",
+          "position": 4,
+          "name": "General Dental Care",
         },
         {
           "@type": "ListItem",
-          position: 5,
-          name: "Teeth Whitening",
+          "position": 5,
+          "name": "Full Mouth Rehabilitation",
         },
         {
           "@type": "ListItem",
-          position: 6,
-          name: "Dental Veneers in Jamshedpur",
+          "position": 6,
+          "name": "Dental Fillings and Composite Fillings",
         },
         {
           "@type": "ListItem",
-          position: 7,
-          name: "Root Canal Treatment",
+          "position": 7,
+          "name": "Cosmetic Dentistry and Smile Makeover",
         },
         {
           "@type": "ListItem",
-          position: 8,
-          name: "Comfort-Focused Dental Care",
+          "position": 8,
+          "name": "Dental Veneers",
         },
         {
           "@type": "ListItem",
-          position: 9,
-          name: "Preventive Dental Care",
+          "position": 9,
+          "name": "Professional Teeth Whitening",
         },
         {
           "@type": "ListItem",
-          position: 10,
-          name: "Dental Cleaning",
+          "position": 10,
+          "name": "Root Canal Treatment",
         },
         {
           "@type": "ListItem",
-          position: 11,
-          name: "Wisdom Tooth Removal",
+          "position": 11,
+          "name": "Preventive Dental Care and Dental Cleaning",
         },
       ],
     });
@@ -119,11 +122,10 @@ const Services = () => {
   }, []);
 
   return (
-    /* IMPORTANT: This wrapper connects Services.jsx to Services.css */
     <main className="services-page">
 
       {/* =========================================================
-          PREMIUM SERVICES HERO
+          SERVICES HERO
       ========================================================== */}
 
       <section
@@ -140,7 +142,7 @@ const Services = () => {
           <div className="services-content">
 
             <span className="services-tag">
-              F&H ALIGNERS & IMPLANT DENTAL CLINIC
+              F&H ALIGNERS &amp; IMPLANT DENTAL CLINIC
             </span>
 
             <h1 id="services-heading">
@@ -150,22 +152,22 @@ const Services = () => {
             </h1>
 
             <p>
-              Explore personalized dental care at F&H Aligners &
-              Implant Dental Clinic in Bistupur, Jamshedpur.
-              Our treatments include clear aligners, dental
-              implants, permanent tooth replacement options,
-              braces, veneers, teeth whitening, smile makeovers,
-              cosmetic dentistry and preventive dental care.
-              We also focus on patient comfort and discussing
-              suitable treatment options according to individual
-              dental needs.
+              Explore personalized dental treatments at F&amp;H
+              Aligners &amp; Implant Dental Clinic in Bistupur,
+              Jamshedpur. Our services include dental implants,
+              permanent tooth replacement, clear aligners,
+              Invisalign, braces, dental veneers, teeth whitening,
+              smile makeovers, cosmetic dentistry and preventive
+              dental care. Our team discusses suitable treatment
+              options according to your individual dental needs.
             </p>
 
             <div className="services-buttons">
+
               <Link
                 to="/contact"
                 className="services-btn primary-service-btn"
-                aria-label="Book a dental appointment in Jamshedpur"
+                aria-label="Book a dental appointment at F&H Dental Clinic"
               >
                 Book Appointment
                 <FaArrowRight />
@@ -177,9 +179,11 @@ const Services = () => {
               >
                 Meet Our Doctors
               </Link>
+
             </div>
 
             <div className="services-stats">
+
               <div>
                 <h3>5000+</h3>
                 <span>Happy Smiles</span>
@@ -191,9 +195,10 @@ const Services = () => {
               </div>
 
               <div>
-                <h3>4.9★</h3>
+                <h3>5.0★</h3>
                 <span>Google Rating</span>
               </div>
+
             </div>
 
           </div>
@@ -211,6 +216,7 @@ const Services = () => {
         <div className="container">
 
           <div className="section-title">
+
             <span className="section-tag">
               OUR DENTAL SERVICES
             </span>
@@ -221,13 +227,13 @@ const Services = () => {
             </h2>
 
             <p>
-              From permanent tooth replacement and correcting
-              dental alignment to improving smile aesthetics
-              and maintaining oral health, our dental treatments
-              are planned around your individual needs. We also
-              focus on preventive dental care and a comfortable
-              patient experience.
+              From replacing missing teeth and correcting dental
+              alignment to improving smile aesthetics and maintaining
+              oral health, our dental treatments are planned around
+              individual needs. We also focus on preventive dental
+              care, clear communication and patient comfort.
             </p>
+
           </div>
 
           <div className="category-grid">
@@ -235,27 +241,29 @@ const Services = () => {
             {/* RESTORE */}
 
             <article className="category-card">
+
               <div className="category-image">
                 <img
                   src={category1}
-                  alt="Dental implants and permanent tooth replacement in Jamshedpur"
+                  alt="Dental treatment room at F&H Dental Clinic for implant and restorative dental care"
                   loading="lazy"
                 />
               </div>
 
               <div className="category-content">
-                <span>Restore & Replace</span>
+
+                <span>Restore &amp; Replace</span>
 
                 <h3>
                   Dental Implants, Tooth Replacement,
-                  Crowns & Bridges
+                  Crowns &amp; Bridges
                 </h3>
 
                 <p>
-                  Explore dental implant and restorative
-                  dentistry options for missing or damaged
-                  teeth. Treatment planning focuses on
-                  function, comfort and natural-looking results.
+                  Explore dental implant and restorative dentistry
+                  options for missing or damaged teeth. Treatment
+                  planning considers oral health, function and
+                  individual dental requirements.
                 </p>
 
                 <a
@@ -265,29 +273,32 @@ const Services = () => {
                   Explore Treatment
                   <FaArrowRight />
                 </a>
+
               </div>
             </article>
 
             {/* ALIGN */}
 
             <article className="category-card">
+
               <div className="category-image">
                 <img
                   src={category2}
-                  alt="Clear aligners and dental braces treatment in Jamshedpur"
+                  alt="Dental treatment room at F&H Dental Clinic for clear aligners and orthodontic treatment"
                   loading="lazy"
                 />
               </div>
 
               <div className="category-content">
-                <span>Straighten & Align</span>
 
-                <h3>Clear Aligners & Dental Braces</h3>
+                <span>Straighten &amp; Align</span>
+
+                <h3>Clear Aligners &amp; Dental Braces</h3>
 
                 <p>
-                  Improve tooth alignment, spacing and bite
-                  through modern orthodontic treatment and
-                  personalized treatment planning.
+                  Explore orthodontic options for improving tooth
+                  alignment, spacing and selected bite concerns
+                  through individualized treatment planning.
                 </p>
 
                 <a
@@ -297,32 +308,34 @@ const Services = () => {
                   Explore Treatment
                   <FaArrowRight />
                 </a>
+
               </div>
             </article>
 
             {/* SMILE */}
 
             <article className="category-card">
+
               <div className="category-image">
                 <img
                   src={category3}
-                  alt="Smile makeover, dental veneers and teeth whitening in Jamshedpur"
+                  alt="F&H Aligners and Implant Dental Clinic reception in Bistupur, Jamshedpur"
                   loading="lazy"
                 />
               </div>
 
               <div className="category-content">
+
                 <span>Enhance Your Smile</span>
 
                 <h3>
-                  Smile Makeovers, Teeth Whitening & Veneers
+                  Smile Makeovers, Teeth Whitening &amp; Veneers
                 </h3>
 
                 <p>
-                  Explore cosmetic dentistry options such as
-                  dental veneers, professional teeth whitening
-                  and smile designing to improve the appearance
-                  of your smile.
+                  Explore cosmetic dentistry options such as dental
+                  veneers, professional teeth whitening and smile
+                  designing to improve the appearance of your smile.
                 </p>
 
                 <a
@@ -332,6 +345,7 @@ const Services = () => {
                   Explore Treatment
                   <FaArrowRight />
                 </a>
+
               </div>
             </article>
 
@@ -351,37 +365,39 @@ const Services = () => {
         <div className="container detail-grid">
 
           <div className="detail-left">
+
             <span className="section-tag">
-              RESTORE & REPLACE
+              RESTORE &amp; REPLACE
             </span>
 
             <h2 id="restore-heading">
-              Permanent Tooth Replacement &
+              Dental Implants &
               <br />
-              Dental Implants
+              Permanent Tooth Replacement
             </h2>
 
             <p>
-              Looking for permanent tooth replacement in
-              Jamshedpur? Dental implants are a fixed tooth
-              replacement option for suitable patients with
-              missing teeth. At F&H Aligners & Implant Dental
-              Clinic in Bistupur, Jamshedpur, treatment planning
-              considers oral health, bone condition and individual
-              dental requirements.
+              Looking for dental implants in Jamshedpur? Dental
+              implants are a fixed tooth replacement option for
+              suitable patients with missing teeth. At F&amp;H
+              Aligners &amp; Implant Dental Clinic in Bistupur,
+              treatment planning considers oral health, bone
+              condition and individual dental requirements.
             </p>
 
             <p>
-              Patients can also enquire about missing teeth
-              replacement, single-tooth implants, full-mouth
-              rehabilitation and other restorative dentistry
-              options following a dental examination.
+              Patients can also enquire about single-tooth
+              implants, full-mouth rehabilitation and other
+              restorative dentistry options following a dental
+              examination.
             </p>
+
           </div>
 
           <div className="detail-right">
 
             <article className="detail-card">
+
               <FaTooth />
 
               <h3>Dental Implants</h3>
@@ -394,9 +410,11 @@ const Services = () => {
               <Link to="/treatments/dental-implants-jamshedpur">
                 Learn More
               </Link>
+
             </article>
 
             <article className="detail-card">
+
               <FaTooth />
 
               <h3>Full Mouth Rehabilitation</h3>
@@ -405,17 +423,46 @@ const Services = () => {
                 Comprehensive restorative treatment planning
                 for severely worn, damaged or compromised teeth.
               </p>
+
+              <Link to="/contact">
+                Enquire About Treatment
+              </Link>
+
             </article>
 
             <article className="detail-card">
+
               <FaTooth />
 
-              <h3>Crowns & Bridges</h3>
+              <h3>Dental Fillings</h3>
+
+              <p>
+                Composite and tooth-coloured filling options
+                for restoring teeth affected by cavities and
+                minor damage.
+              </p>
+
+              <Link to="/contact">
+                Enquire About Treatment
+              </Link>
+
+            </article>
+
+            <article className="detail-card">
+
+              <FaTooth />
+
+              <h3>Crowns &amp; Bridges</h3>
 
               <p>
                 Dental restorations designed to improve
                 tooth strength, function and appearance.
               </p>
+
+              <Link to="/contact">
+                Enquire About Treatment
+              </Link>
+
             </article>
 
           </div>
@@ -436,55 +483,67 @@ const Services = () => {
           <div className="detail-right">
 
             <article className="detail-card">
+
               <FaTeeth />
 
-              <h3>Clear Aligners</h3>
+              <h3>Clear Aligners &amp; Invisalign</h3>
 
               <p>
                 Discreet orthodontic treatment designed to
                 gradually improve tooth alignment. Ask about
-                Invisalign and clear aligner treatment options.
+                Invisalign and other clear aligner treatment options.
               </p>
 
               <Link to="/treatments/clear-aligners-jamshedpur">
                 Learn More
               </Link>
+
             </article>
 
             <article className="detail-card">
+
               <FaTeeth />
 
               <h3>Dental Braces</h3>
 
               <p>
-                Orthodontic treatment for correcting crowding,
-                spacing and bite-related concerns.
+                Orthodontic treatment options for correcting
+                crowding, spacing and selected bite-related concerns.
               </p>
 
               <Link to="/treatments/dental-braces-jamshedpur">
                 Learn More
               </Link>
+
             </article>
 
           </div>
 
           <div className="detail-left">
+
             <span className="section-tag">
-              STRAIGHTEN & ALIGN
+              STRAIGHTEN &amp; ALIGN
             </span>
 
             <h2 id="align-heading">
               Clear Aligners &
               <br />
-              Dental Braces
+              Dental Braces in Jamshedpur
             </h2>
 
             <p>
-              Correct crowding, spacing and bite concerns
-              through personalized orthodontic treatment.
-              Clear aligners and braces are planned according
+              Correct crowding, spacing and selected bite concerns
+              through personalized orthodontic treatment. Clear
+              aligners and dental braces are planned according
               to each patient's individual dental needs.
             </p>
+
+            <p>
+              A dental consultation helps determine which
+              orthodontic option may be suitable for your teeth
+              and treatment goals.
+            </p>
+
           </div>
 
         </div>
@@ -502,18 +561,19 @@ const Services = () => {
         <div className="container detail-grid">
 
           <div className="detail-left">
+
             <span className="section-tag">
               COSMETIC DENTISTRY
             </span>
 
             <h2 id="smile-heading">
-              Veneers, Smile Designing &
+              Dental Veneers, Smile Designing &
               <br />
               Cosmetic Dentistry
             </h2>
 
             <p>
-              Looking for veneers in Jamshedpur or cosmetic
+              Looking for dental veneers in Jamshedpur or cosmetic
               dentistry options? Dental veneers may help improve
               the appearance of selected teeth by addressing
               concerns related to colour, shape and appearance.
@@ -526,11 +586,13 @@ const Services = () => {
               planning are based on each patient's dental
               condition, preferences and smile goals.
             </p>
+
           </div>
 
           <div className="detail-right three-card">
 
             <article className="detail-card">
+
               <FaMagic />
 
               <h3>Smile Makeover</h3>
@@ -543,9 +605,11 @@ const Services = () => {
               <Link to="/treatments/smile-makeover-jamshedpur">
                 Learn More
               </Link>
+
             </article>
 
             <article className="detail-card">
+
               <FaSmile />
 
               <h3>Teeth Whitening</h3>
@@ -558,9 +622,11 @@ const Services = () => {
               <Link to="/treatments/teeth-whitening-jamshedpur">
                 Learn More
               </Link>
+
             </article>
 
             <article className="detail-card">
+
               <FaMagic />
 
               <h3>Dental Veneers</h3>
@@ -574,6 +640,7 @@ const Services = () => {
               <Link to="/treatments/dental-veneers-jamshedpur">
                 Learn More
               </Link>
+
             </article>
 
           </div>
@@ -581,7 +648,7 @@ const Services = () => {
       </section>
 
       {/* =========================================================
-          PAINLESS & COMFORT-FOCUSED DENTISTRY
+          PATIENT-CENTRED DENTAL CARE
       ========================================================== */}
 
       <section
@@ -592,23 +659,23 @@ const Services = () => {
         <div className="container detail-grid">
 
           <div className="detail-left">
+
             <span className="section-tag">
               PATIENT-CENTRED DENTAL CARE
             </span>
 
             <h2 id="comfort-heading">
-              Painless Dentistry &
+              Patient-Centred &
               <br />
               Comfortable Dental Care
             </h2>
 
             <p>
-              If you are looking for painless dentistry in
-              Jamshedpur, discuss your concerns with the dental
-              team before treatment. The clinic focuses on
-              understanding patient comfort, explaining
-              procedures and discussing appropriate
-              pain-management options where suitable.
+              Dental care should begin with understanding each
+              patient's concerns and treatment needs. Our approach
+              focuses on explaining procedures, discussing patient
+              comfort and considering appropriate pain-management
+              options where clinically suitable.
             </p>
 
             <p>
@@ -620,11 +687,13 @@ const Services = () => {
             <Link to="/treatments/root-canal-treatment-jamshedpur">
               Learn About Root Canal Treatment
             </Link>
+
           </div>
 
           <div className="detail-right">
 
             <article className="detail-card">
+
               <FaSmile />
 
               <h3>Comfort-Focused Care</h3>
@@ -633,9 +702,11 @@ const Services = () => {
                 Discuss dental anxiety, treatment concerns
                 and comfort options with the dental team.
               </p>
+
             </article>
 
             <article className="detail-card">
+
               <FaTooth />
 
               <h3>Preventive Dental Care</h3>
@@ -645,6 +716,11 @@ const Services = () => {
                 cleaning can help maintain oral health and
                 identify dental concerns early.
               </p>
+
+              <Link to="/contact">
+                Book a Dental Check-up
+              </Link>
+
             </article>
 
           </div>
@@ -657,23 +733,26 @@ const Services = () => {
 
       <section
         className="service-marquee"
-        aria-label="F&H Dental Clinic benefits"
+        aria-label="F&H Dental Clinic services and approach"
       >
         <div className="marquee">
+
           <div className="marquee-track">
-            <span>Experienced Clinical Team</span>
-            <span>Modern Technology & Materials</span>
-            <span>Focus On Long-Term Results</span>
-            <span>Digital Dentistry</span>
-            <span>Smile Design Experts</span>
-            <span>Patient First Treatment</span>
 
             <span>Experienced Clinical Team</span>
-            <span>Modern Technology & Materials</span>
-            <span>Focus On Long-Term Results</span>
+            <span>Modern Dental Technology</span>
+            <span>Personalized Treatment Planning</span>
             <span>Digital Dentistry</span>
-            <span>Smile Design Experts</span>
-            <span>Patient First Treatment</span>
+            <span>Cosmetic Dentistry</span>
+            <span>Patient-Centred Dental Care</span>
+
+            <span>Experienced Clinical Team</span>
+            <span>Modern Dental Technology</span>
+            <span>Personalized Treatment Planning</span>
+            <span>Digital Dentistry</span>
+            <span>Cosmetic Dentistry</span>
+            <span>Patient-Centred Dental Care</span>
+
           </div>
         </div>
       </section>
@@ -689,6 +768,7 @@ const Services = () => {
         <div className="container">
 
           <div className="doctor-heading">
+
             <span className="section-tag">
               OUR SPECIALISTS
             </span>
@@ -701,31 +781,36 @@ const Services = () => {
             </h2>
 
             <p>
-              Meet the dental specialists providing
-              implant-focused, Invisalign and cosmetic
-              dentistry consultations at F&H Dental Clinic
-              in Jamshedpur.
+              Meet the dental specialists providing implant,
+              Invisalign, orthodontic and cosmetic dentistry
+              consultations at F&amp;H Dental Clinic in Jamshedpur.
             </p>
+
           </div>
 
           {/* DOCTOR 1 */}
 
-         <div className="doctor-row reverse">
+          <div className="doctor-row reverse">
+
             <div className="doctor-image-wrapper">
+
               <div className="doctor-image-bg-glow"></div>
 
               <div className="doctor-image">
+
                 <img
                   src={doctor2}
-                  alt="Dr. Fida, Invisalign Provider and Cosmetic Dentistry specialist at F&H Dental Clinic in Jamshedpur"
+                  alt="Dr. Fida, Invisalign Provider and Cosmetic Dentistry at F&H Dental Clinic in Jamshedpur"
                   loading="lazy"
                 />
 
                 <div className="doctor-image-overlay"></div>
+
               </div>
             </div>
 
             <div className="doctor-content">
+
               <span className="specialty-badge">
                 Invisalign Provider
               </span>
@@ -754,27 +839,33 @@ const Services = () => {
                 <span>View Profile</span>
                 <FaArrowRight />
               </Link>
+
             </div>
           </div>
 
           {/* DOCTOR 2 */}
 
           <div className="doctor-row">
+
             <div className="doctor-image-wrapper">
+
               <div className="doctor-image-bg-glow"></div>
 
               <div className="doctor-image">
+
                 <img
                   src={doctor1}
-                  alt="Dr. Hazra, Implantologist at F&H Dental Clinic in Jamshedpur"
+                  alt="Dr. Hazra, Implantologist at F&H Aligners and Implant Dental Clinic in Jamshedpur"
                   loading="lazy"
                 />
 
                 <div className="doctor-image-overlay"></div>
+
               </div>
             </div>
 
             <div className="doctor-content">
+
               <span className="specialty-badge">
                 Implantologist
               </span>
@@ -797,7 +888,15 @@ const Services = () => {
                 <span>View Profile</span>
                 <FaArrowRight />
               </Link>
+
             </div>
+          </div>
+
+          <div className="doctor-heading doctor-more-link">
+            <Link to="/doctor" className="doctor-btn">
+              Meet All Our Doctors
+              <FaArrowRight />
+            </Link>
           </div>
 
         </div>
@@ -814,6 +913,7 @@ const Services = () => {
         <div className="container">
 
           <div className="additional-heading">
+
             <span className="section-tag">
               MORE DENTAL TREATMENTS
             </span>
@@ -821,79 +921,67 @@ const Services = () => {
             <h2 id="additional-heading">
               Additional Dental Treatments
               <br />
-              Offered at F&H Dental
+              Offered at F&amp;H Dental
             </h2>
 
             <p>
               Along with orthodontic, implant and cosmetic
               treatments, explore general and preventive dental
-              care options, including routine checkups, dental
-              cleaning, fillings and selected restorative
-              procedures.
+              care options, including routine check-ups, dental
+              cleaning, fillings and selected restorative procedures.
             </p>
+
           </div>
 
           <div className="additional-grid">
 
-            <article className="additional-card">
+            <Link
+              to="/contact"
+              className="additional-card"
+            >
               <FaTooth />
-              <h4>General Dental Checkup</h4>
-            </article>
+              <h4>General Dental Check-up</h4>
+            </Link>
 
-            <article className="additional-card">
+            <Link
+              to="/treatments/root-canal-treatment-jamshedpur"
+              className="additional-card"
+            >
               <FaTooth />
               <h4>Root Canal Treatment</h4>
-            </article>
+            </Link>
 
-            <article className="additional-card">
+            <Link
+              to="/contact"
+              className="additional-card"
+            >
               <FaTooth />
               <h4>Dental Fillings</h4>
-            </article>
+            </Link>
 
-            <article className="additional-card">
+            <Link
+              to="/contact"
+              className="additional-card"
+            >
               <FaTooth />
-              <h4>Tooth-Coloured Fillings</h4>
-            </article>
+              <h4>Composite Fillings</h4>
+            </Link>
 
-            <article className="additional-card">
-              <FaTooth />
-              <h4>Wisdom Tooth Removal</h4>
-            </article>
-
-            <article className="additional-card">
+            <Link
+              to="/contact"
+              className="additional-card"
+            >
               <FaTooth />
               <h4>Dental Cleaning</h4>
-            </article>
+            </Link>
 
-            <article className="additional-card">
+            <Link
+              to="/contact"
+              className="additional-card"
+            >
               <FaTooth />
               <h4>Preventive Dental Care</h4>
-            </article>
-
-            <article className="additional-card">
-              <FaTooth />
-              <h4>Gum Disease Treatment</h4>
-            </article>
-
-            <article className="additional-card">
-              <FaTooth />
-              <h4>Fluoride Treatment</h4>
-            </article>
-
-            <article className="additional-card">
-              <FaTooth />
-              <h4>Dentures</h4>
-            </article>
-
-            <article className="additional-card">
-              <FaTooth />
-              <h4>Post & Core</h4>
-            </article>
-
-            <article className="additional-card">
-              <FaTooth />
-              <h4>Minor Oral Surgery</h4>
-            </article>
+            </Link>
 
           </div>
         </div>
@@ -912,6 +1000,7 @@ const Services = () => {
           <div className="cta-wrapper">
 
             <div className="cta-left">
+
               <span className="section-tag">
                 BOOK YOUR VISIT
               </span>
@@ -925,12 +1014,13 @@ const Services = () => {
               <p>
                 Whether you need a routine dental check-up,
                 clear aligners, permanent tooth replacement,
-                teeth whitening or a smile makeover, our
-                specialists are here to discuss personalized
-                dental care options in Jamshedpur.
+                teeth whitening or a smile makeover, our team
+                is here to discuss personalized dental care
+                options in Jamshedpur.
               </p>
 
               <div className="cta-buttons">
+
                 <Link
                   to="/contact"
                   className="cta-primary-btn"
@@ -945,19 +1035,23 @@ const Services = () => {
                 >
                   Call Now
                 </a>
+
               </div>
             </div>
 
             <div className="cta-right">
+
               <div className="contact-card">
+
                 <h3>Visit Our Clinic</h3>
 
                 <p>
-                  F&H Aligners & Implant Dental Clinic
+                  F&amp;H Aligners &amp; Implant Dental Clinic
                 </p>
 
                 <span>
-                  📍 Bistupur, Jamshedpur, Jharkhand
+                  📍 Chowdhary Road, Ram Das Bhatta,
+                  Bistupur, Jamshedpur, Jharkhand 831001
                 </span>
 
                 <span>
@@ -965,8 +1059,13 @@ const Services = () => {
                 </span>
 
                 <span>
-                  🕘 Mon - Sat : 10 AM – 8 PM
+                  🕘 Monday – Saturday: 10 AM – 8 PM
                 </span>
+
+                <span>
+                  🕘 Sunday: 11 AM – 6 PM
+                </span>
+
               </div>
             </div>
 

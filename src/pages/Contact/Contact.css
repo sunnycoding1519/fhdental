@@ -121,6 +121,16 @@
   font-size: 13px;
 }
 
+.contact-breadcrumb a {
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+  transition: var(--contact-transition);
+}
+
+.contact-breadcrumb a:hover {
+  color: var(--contact-gold-light);
+}
+
 .contact-breadcrumb svg {
   font-size: 11px;
   color: var(--contact-gold);
@@ -364,11 +374,17 @@
   margin-bottom: 11px;
 }
 
-.contact-info-item p {
+.contact-info-item p,
+.contact-info-item address {
   font-size: 13px;
   line-height: 1.85;
   color: rgba(255, 255, 255, 0.69);
   margin: 0 0 9px;
+}
+
+.contact-info-item address {
+  font-style: normal;
+  overflow-wrap: anywhere;
 }
 
 .contact-info-item a {
@@ -382,6 +398,7 @@
   margin-top: 7px;
   transition: var(--contact-transition);
   overflow-wrap: anywhere;
+  max-width: 100%;
 }
 
 .contact-info-item a:hover {
@@ -390,6 +407,7 @@
 }
 
 .contact-info-item a svg {
+  flex-shrink: 0;
   font-size: 11px;
 }
 
@@ -470,12 +488,12 @@
 ========================================================= */
 
 .whatsapp-contact-panel {
-  align-self: start;
+  align-self: center;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
-  height: fit-content;
-  min-height: 0;
+  justify-content: center;
+  min-height: 460px;
+  height: 100%;
 }
 
 .whatsapp-contact-content {
@@ -611,7 +629,18 @@
 }
 
 /* =========================================================
-   10. RESPONSIVE DESIGN
+   10. ACCESSIBILITY
+========================================================= */
+
+.contact-section a:focus-visible,
+.contact-hero a:focus-visible {
+  outline: 2px solid var(--contact-gold-light);
+  outline-offset: 5px;
+  border-radius: 4px;
+}
+
+/* =========================================================
+   11. TABLET RESPONSIVE
 ========================================================= */
 
 @media (max-width: 1100px) {
@@ -638,8 +667,14 @@
 
   .whatsapp-contact-panel {
     width: 100%;
+    min-height: 380px;
+    height: auto;
   }
 }
+
+/* =========================================================
+   12. MOBILE RESPONSIVE
+========================================================= */
 
 @media (max-width: 768px) {
   .contact-hero {
@@ -694,7 +729,8 @@
   }
 
   .whatsapp-contact-panel {
-    padding: 35px 28px;
+    min-height: auto;
+    height: auto;
   }
 
   .contact-map-section {
@@ -776,7 +812,8 @@
     font-size: 18px;
   }
 
-  .contact-info-item p {
+  .contact-info-item p,
+  .contact-info-item address {
     font-size: 12px;
   }
 
@@ -817,7 +854,7 @@
 }
 
 /* =========================================================
-   11. ACCESSIBILITY & MOTION
+   13. REDUCED MOTION
 ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -826,27 +863,5 @@
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-}
-/* Balance WhatsApp panel with the clinic information column */
-
-@media (min-width: 1101px) {
-  .whatsapp-contact-panel {
-    min-height: 460px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-}
-
-@media (max-width: 1100px) {
-  .whatsapp-contact-panel {
-    min-height: 380px;
-  }
-}
-
-@media (max-width: 768px) {
-  .whatsapp-contact-panel {
-    min-height: auto;
   }
 }
