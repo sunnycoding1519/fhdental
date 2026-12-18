@@ -12,62 +12,62 @@ const faqData = [
   {
     question: "What are Invisible Aligners?",
     answer:
-      "Invisible aligners are clear, removable orthodontic trays designed to gradually straighten teeth. They offer a discreet alternative to traditional metal braces and can be removed while eating, drinking and brushing."
+      "Invisible aligners are clear, removable orthodontic trays designed to gradually straighten teeth. They offer a discreet alternative to traditional braces and can generally be removed while eating, drinking and cleaning your teeth."
   },
   {
     question: "What is Invisalign treatment?",
     answer:
-      "Invisalign is an advanced clear aligner treatment that uses a series of custom-made transparent trays to gradually move teeth into their desired positions. Your dentist will assess your teeth and create a personalized treatment plan."
+      "Invisalign is a clear aligner system that uses a series of custom-made transparent trays to gradually move teeth. A dental professional assesses your teeth and bite to determine whether Invisalign treatment may be suitable for you."
   },
   {
     question: "Am I suitable for Clear Aligner treatment?",
     answer:
-      "Clear aligners can help treat several orthodontic concerns, including crowded teeth, gaps and certain bite problems. Suitability depends on your individual dental condition and should be determined through a professional consultation."
+      "Clear aligners may help address orthodontic concerns such as crowded teeth, gaps and certain bite problems. Suitability depends on your individual dental condition and the complexity of the required tooth movements. A professional orthodontic assessment is necessary."
   },
   {
-    question: "Are Dental Implants a Permanent Tooth Replacement option?",
+    question: "Are Dental Implants a Permanent Tooth Replacement Option?",
     answer:
-      "Dental implants are a long-term option for permanent tooth replacement. They are designed to replace missing teeth and support natural-looking replacement teeth. Their longevity depends on individual oral health, proper placement, regular dental checkups and good oral hygiene."
+      "Dental implants are a long-term option for replacing missing teeth. They are designed to support replacement teeth and restore aspects of chewing and appearance. Their longevity depends on factors such as oral health, treatment planning, maintenance and regular dental check-ups."
   },
   {
-    question: "Is Dental Implant treatment painful?",
+    question: "Is Dental Implant Treatment Painful?",
     answer:
-      "Dental implant procedures are generally performed under local anesthesia to help keep patients comfortable. Some soreness or swelling may occur after treatment, which can usually be managed with appropriate aftercare and medication prescribed by your dentist."
+      "Dental implant procedures are generally performed using local anaesthesia to help manage discomfort during treatment. Some soreness or swelling may occur afterwards. Your dentist will explain appropriate aftercare and medication based on your individual needs."
   },
   {
-   question: "What is Comfort-Focused Dentistry?",
+    question: "What is Comfort-Focused Dentistry?",
     answer:
-  "Comfort-focused dentistry refers to dental care that prioritizes patient comfort through appropriate anesthesia, gentle techniques and clear communication. At F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur, treatment and pain-management options are discussed according to each patient's needs."
+      "Comfort-focused dentistry prioritises patient comfort through appropriate anaesthesia, considerate techniques and clear communication. At F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur, treatment and comfort-management options are discussed according to each patient's needs."
   },
   {
-    question: "Is Root Canal Treatment painful?",
+    question: "Is Root Canal Treatment Painful?",
     answer:
-      "Modern root canal treatment is performed using local anesthesia and dental techniques designed to keep patients comfortable. The procedure helps treat infection or inflammation inside a tooth and can relieve the pain associated with these conditions."
+      "Root canal treatment is generally performed using local anaesthesia to help manage discomfort during the procedure. It is used to treat infection or inflammation inside a tooth. Your dentist can explain the procedure, aftercare and what to expect during recovery."
   },
   {
-    question: "Do you provide Dental Veneers in Jamshedpur?",
+    question: "Do You Provide Dental Veneers in Jamshedpur?",
     answer:
-      "Dental veneers are thin coverings placed on the front surfaces of teeth to improve their appearance. They may help address concerns such as discoloration, minor chips and certain shape or spacing issues. A dental consultation is necessary to determine whether veneers are suitable for your teeth."
+      "Dental veneers are thin coverings placed on the visible surfaces of selected teeth to improve their appearance. Depending on the case, they may help address discolouration, chips and certain shape or spacing concerns. A dental consultation is necessary to assess suitability."
   },
   {
-    question: "How long does professional Teeth Whitening last?",
+    question: "How Long Does Professional Teeth Whitening Last?",
     answer:
-      "Professional teeth whitening results vary from person to person. They depend on eating habits, lifestyle choices and oral hygiene. Regular dental care and limiting staining foods and drinks can help maintain your results."
+      "Teeth whitening results vary between individuals. Their duration depends on factors such as eating habits, lifestyle and oral hygiene. Following your dentist's advice and maintaining regular dental care may help manage surface stains."
   },
   {
-    question: "Do you provide Smile Makeover treatments?",
+    question: "Do You Provide Smile Makeover Treatments?",
     answer:
-      "Smile makeover treatments can include cosmetic procedures such as teeth whitening, veneers, clear aligners and other treatments selected according to your smile goals and dental requirements."
+      "A smile makeover may involve cosmetic or restorative procedures such as teeth whitening, veneers, clear aligners and other treatments. The combination depends on your dental condition, oral health and smile goals."
   },
   {
-    question: "How can I book a dental appointment?",
+    question: "How Can I Book a Dental Appointment?",
     answer:
-      "You can book an appointment by contacting F&H Aligners & Implant Dental Clinic through the Contact page or by calling +91 9122266733. We recommend scheduling your visit in advance."
+      "You can enquire about an appointment through the Contact page or by calling +91 91222 66733. You can also contact F&H Aligners & Implant Dental Clinic through WhatsApp to discuss your appointment requirements."
   },
   {
-    question: "Where is F&H Aligners & Implant Dental Clinic located?",
+    question: "Where Is F&H Aligners & Implant Dental Clinic Located?",
     answer:
-      "F&H Aligners & Implant Dental Clinic is located in Bistupur, Jamshedpur, Jharkhand. You can visit our Contact page for the clinic's location on Google Maps and directions."
+      "F&H Aligners & Implant Dental Clinic is located at Chowdhary Road, Ram Das Bhatta, Bistupur, Jamshedpur, Jharkhand – 831001. Visit our Contact page for the Google Maps location and directions."
   }
 ];
 
@@ -90,10 +90,10 @@ function FAQ() {
 
           <p>
             Find answers to common questions about Invisalign,
-            clear aligners, dental implants, permanent tooth
-            replacement, dental veneers, teeth whitening and
-            painless dentistry options at F&H Aligners & Implant
-            Dental Clinic in Bistupur, Jamshedpur.
+            clear aligners, dental implants, tooth replacement,
+            dental veneers, teeth whitening and comfort-focused
+            dental care at F&amp;H Aligners &amp; Implant Dental
+            Clinic in Bistupur, Jamshedpur.
           </p>
         </div>
 
@@ -134,6 +134,37 @@ function FAQ() {
               </div>
             );
           })}
+        </div>
+
+        {/* RELATED TREATMENTS */}
+        <div className="faq-related-links">
+          <h2>Explore Our Dental Treatments</h2>
+
+          <div className="faq-related-grid">
+            <Link to="/treatments/clear-aligners-jamshedpur">
+              Clear Aligners
+            </Link>
+
+            <Link to="/treatments/dental-implants-jamshedpur">
+              Dental Implants
+            </Link>
+
+            <Link to="/treatments/dental-braces-jamshedpur">
+              Dental Braces
+            </Link>
+
+            <Link to="/treatments/dental-veneers-jamshedpur">
+              Dental Veneers
+            </Link>
+
+            <Link to="/treatments/teeth-whitening-jamshedpur">
+              Teeth Whitening
+            </Link>
+
+            <Link to="/treatments/root-canal-treatment-jamshedpur">
+              Root Canal Treatment
+            </Link>
+          </div>
         </div>
 
         {/* FAQ CONTACT CTA */}

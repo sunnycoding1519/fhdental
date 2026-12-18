@@ -1,129 +1,137 @@
-.floating-btn{
 
-position:fixed;
+/*====================================================
+              FLOATING ACTION BUTTONS
+====================================================*/
 
-right:25px;
-
-width:58px;
-
-height:58px;
-
-border-radius:50%;
-
-display:flex;
-
-align-items:center;
-
-justify-content:center;
-
-font-size:24px;
-
-color:#fff;
-
-box-shadow:0 10px 30px rgba(0,0,0,.18);
-
-transition:.35s ease;
-
-z-index:9999;
-
-animation:float 3s ease-in-out infinite;
-
+.floating-btn {
+  position: fixed;
+  right: 25px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .18);
+  transition: .35s ease;
+  z-index: 9999;
+  animation: float 3s ease-in-out infinite;
 }
 
-.floating-btn:hover{
-
-transform:translateY(-6px) scale(1.08);
-
+.floating-btn:hover {
+  transform: translateY(-6px) scale(1.08);
 }
 
 /* WhatsApp */
 
-.whatsapp{
-
-bottom:30px;
-
-background:#25D366;
-
+.whatsapp {
+  bottom: 30px;
+  background: #25D366;
 }
 
 /* Call */
 
-.call{
-
-bottom:100px;
-
-background:var(--gold);
-
+.call {
+  bottom: 100px;
+  background: var(--gold);
 }
 
-/* Scroll Top */
+/* Google Maps Directions */
 
-.top{
+.directions {
+  bottom: 170px;
+  background: #4285F4;
+}
 
-bottom:170px;
+/* Scroll To Top */
 
-background:#111;
+.top {
+  bottom: 240px;
+  background: #111;
+  border: none;
+  cursor: pointer;
+}
 
-border:none;
+/* Keyboard Accessibility */
 
-cursor:pointer;
-
+.floating-btn:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
 }
 
 /* Floating Animation */
 
-@keyframes float{
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
 
-0%{
+  50% {
+    transform: translateY(-5px);
+  }
 
-transform:translateY(0);
-
+  100% {
+    transform: translateY(0);
+  }
 }
 
-50%{
+/*====================================================
+                       MOBILE
+====================================================*/
 
-transform:translateY(-5px);
+@media (max-width: 768px) {
+  .floating-btn {
+    width: 52px;
+    height: 52px;
+    font-size: 21px;
+    right: 18px;
+  }
 
+  .whatsapp {
+    bottom: 20px;
+  }
+
+  .call {
+    bottom: 85px;
+  }
+
+  .directions {
+    bottom: 150px;
+  }
+
+  .top {
+    bottom: 215px;
+  }
 }
 
-100%{
+/*====================================================
+                    SMALL MOBILE
+====================================================*/
 
-transform:translateY(0);
+@media (max-width: 380px) {
+  .floating-btn {
+    width: 48px;
+    height: 48px;
+    font-size: 19px;
+    right: 14px;
+  }
 
-}
+  .whatsapp {
+    bottom: 16px;
+  }
 
-}
+  .call {
+    bottom: 76px;
+  }
 
-@media(max-width:768px){
+  .directions {
+    bottom: 136px;
+  }
 
-.floating-btn{
-
-width:52px;
-
-height:52px;
-
-font-size:21px;
-
-right:18px;
-
-}
-
-.whatsapp{
-
-bottom:20px;
-
-}
-
-.call{
-
-bottom:85px;
-
-}
-
-.top{
-
-bottom:150px;
-
-}
-
+  .top {
+    bottom: 196px;
+  }
 }

@@ -1,5 +1,4 @@
 
-import React from "react";
 import "./Contact.css";
 
 import heroImage from "../../assets/images/gallery/fh-reception-branding.png";
@@ -11,7 +10,7 @@ import {
   FaClock,
   FaArrowRight,
   FaTooth,
-  FaWhatsapp
+  FaWhatsapp,
 } from "react-icons/fa";
 
 function Contact() {
@@ -25,7 +24,7 @@ function Contact() {
 
   return (
     <>
-      {/* PREMIUM CONTACT HERO */}
+      {/* CONTACT HERO */}
 
       <section
         className="contact-hero"
@@ -37,13 +36,13 @@ function Contact() {
 
         <div className="contact-hero-content">
           <span className="contact-eyebrow">
-            A BRANCH OF HAZRA DENTAL WELLNESS
+            A BRANCH OF Dr. HAZRA's DENTAL WELLNESS CLINIC
           </span>
 
           <h1 id="contact-hero-heading">
             Let's Begin Your
             <br />
-            <span>Smile Journey.</span>
+            <span>Smile Journey</span>
           </h1>
 
           <p>
@@ -51,11 +50,11 @@ function Contact() {
             Connect with our team to discuss your dental needs.
           </p>
 
-          <div className="contact-breadcrumb">
-            <span>Home</span>
-            <FaArrowRight />
-            <strong>Contact Us</strong>
-          </div>
+          <nav className="contact-breadcrumb" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <FaArrowRight aria-hidden="true" />
+            <strong aria-current="page">Contact Us</strong>
+          </nav>
         </div>
 
         <div className="contact-hero-bottom">
@@ -77,7 +76,7 @@ function Contact() {
             <h2>
               Your Next Step
               <br />
-              <span>Starts Here.</span>
+              <span>Starts Here</span>
             </h2>
 
             <p>
@@ -123,16 +122,17 @@ function Contact() {
                     <span>VISIT OUR CLINIC</span>
                     <h4>Our Location</h4>
 
-                    <p>
+                    <address>
                       Chowdhary Rd, Ram Das Bhatta,
                       Bistupur, Jamshedpur,
                       Jharkhand 831001, India
-                    </p>
+                    </address>
 
                     <a
-                      href="https://www.google.com/maps?q=22.7963062,86.1790605"
+                      href="https://www.google.com/maps/dir/?api=1&destination=F%26H+Aligners+and+Implant+Dental+Clinic%2C+Chowdhary+Rd%2C+Ram+Das+Bhatta%2C+Bistupur%2C+Jamshedpur%2C+Jharkhand+831001"
                       target="_blank"
                       rel="noopener noreferrer"
+                      aria-label="Get directions to F&H Dental Clinic"
                     >
                       Get Directions <FaArrowRight />
                     </a>
@@ -171,8 +171,8 @@ function Contact() {
                     <span>EMAIL US</span>
                     <h4>Send an Enquiry</h4>
 
-                    <a href="mailto:info@fhdentalclinic.com">
-                      info@fhdentalclinic.com
+                    <a href="mailto:fhalignersandimplant@gmail.com">
+                      fhalignersandimplant@gmail.com
                     </a>
                   </div>
                 </div>
@@ -190,11 +190,11 @@ function Contact() {
                     <span>CLINIC SCHEDULE</span>
                     <h4>Opening Information</h4>
 
-                    <p>Monday – Thursday: 10 AM – 8 PM</p>
-                    <p>Friday – Saturday: 10 AM – 8 PM</p>
+                    <p>Monday – Saturday: 10 AM – 8 PM</p>
+                    <p>Sunday: 11 AM – 6 PM</p>
 
                     <p className="contact-hours-note">
-                      Please contact our team to confirm appointment availability.
+                      Please contact our team to confirm appointment availability
                     </p>
                   </div>
                 </div>
@@ -212,7 +212,7 @@ function Contact() {
                 <h3>
                   Let's Talk About
                   <br />
-                  Your Smile.
+                  Your Smile
                 </h3>
 
                 <p>
@@ -262,13 +262,13 @@ function Contact() {
 
             <div className="contact-map-heading">
               <span>FIND US</span>
-              <h3>Visit Our Clinic.</h3>
+              <h3>Visit Our Clinic</h3>
             </div>
 
             <div className="contact-map-box">
               <iframe
-                title="F&H Aligners and Implant Dental Clinic Location"
-                src="https://www.google.com/maps?q=22.7963062,86.1790605&output=embed"
+                title="Map showing F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur"
+                src="https://www.google.com/maps?q=F%26H+Aligners+and+Implant+Dental+Clinic%2C+Chowdhary+Rd%2C+Ram+Das+Bhatta%2C+Bistupur%2C+Jamshedpur%2C+Jharkhand+831001&output=embed"
                 loading="lazy"
                 allowFullScreen
                 referrerPolicy="no-referrer-when-downgrade"

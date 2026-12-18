@@ -4,6 +4,8 @@ import { Link } from "react-router-dom";
 
 import {
   FaInstagram,
+  FaFacebookF,
+  FaYoutube,
   FaPhoneAlt,
   FaMapMarkerAlt
 } from "react-icons/fa";
@@ -26,10 +28,10 @@ function Footer() {
               />
             </Link>
 
-           <p>
-  Dental care, clear aligners and dental implants
-  for confident, healthy smiles in Jamshedpur.
-</p>
+            <p>
+              Dental care, Clear Aligners and Dental Implants
+              for Confident, Healthy Smiles in Jamshedpur.
+            </p>
           </div>
 
           {/* Social Links */}
@@ -44,6 +46,24 @@ function Footer() {
             >
               <FaInstagram />
             </a>
+
+            <a
+              href="https://www.facebook.com/profile.php?id=61591647386376"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow F&H Dental Clinic on Facebook"
+            >
+              <FaFacebookF />
+            </a>
+
+            <a
+              href="https://www.youtube.com/@fhalignersandimplantdentalclin"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Subscribe to F&H Dental Clinic on YouTube"
+            >
+              <FaYoutube />
+            </a>
           </div>
 
         </div>
@@ -56,7 +76,8 @@ function Footer() {
           <div className="footer-contact-item">
             <FaMapMarkerAlt />
             <span>
-              Bistupur, Jamshedpur, Jharkhand
+              Chowdhary Rd, Ram Das Bhatta, Bistupur,
+              Jamshedpur, Jharkhand 831001
             </span>
           </div>
 

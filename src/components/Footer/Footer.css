@@ -114,7 +114,7 @@
 .footer-social {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 16px;
 }
 
 .footer-social span {
@@ -139,9 +139,29 @@
   transition: all .35s ease;
 }
 
-.footer-social a:hover {
-  background: #C7A046;
+/* Instagram */
+.footer-social a:nth-of-type(1):hover {
+  background: #E1306C;
+  border-color: #E1306C;
   color: #fff;
+}
+
+/* Facebook */
+.footer-social a:nth-of-type(2):hover {
+  background: #1877F2;
+  border-color: #1877F2;
+  color: #fff;
+}
+
+/* YouTube */
+.footer-social a:nth-of-type(3):hover {
+  background: #FF0000;
+  border-color: #FF0000;
+  color: #fff;
+}
+
+/* Common Hover Animation */
+.footer-social a:hover {
   transform: translateY(-5px);
   box-shadow: 0 8px 22px rgba(199, 160, 70, .25);
 }

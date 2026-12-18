@@ -2,19 +2,18 @@
 import { useEffect } from "react";
 import { Link, useParams, Navigate } from "react-router-dom";
 import "./Treatment.css";
+import { FaWhatsapp } from "react-icons/fa";
 
+// Keep this domain consistent with the canonical domain configured for the website.
 const SITE_URL = "https://fhalignersanddentalclinic.com";
 
 const treatments = {
   "dental-implants-jamshedpur": {
     title: "Dental Implants in Jamshedpur",
-    seoTitle:
-      "Dental Implants & Permanent Tooth Replacement in Jamshedpur | F&H Dental Clinic",
-    metaDescription:
-      "Explore dental implants and permanent tooth replacement options at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur.",
+    seoTitle: "Dental Implants & Permanent Tooth Replacement in Jamshedpur | F&H Dental Clinic",
+    metaDescription: "Explore dental implants and permanent tooth replacement options at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur.",
     subtitle: "Explore options for replacing missing teeth.",
-    description:
-      "Dental implants are one option for permanent tooth replacement. They are designed to support replacement teeth and restore aspects of chewing and appearance. At F&H Aligners & Implant Dental Clinic, patients can enquire about dental implants and missing teeth replacement consultations in Bistupur, Jamshedpur.",
+    description: "Dental implants are one option for permanent tooth replacement. They are designed to support replacement teeth and restore aspects of chewing and appearance. At F&H Aligners & Implant Dental Clinic, patients can enquire about dental implants and missing teeth replacement consultations in Bistupur, Jamshedpur.",
     sections: [
       {
         heading: "What are dental implants?",
@@ -42,11 +41,9 @@ const treatments = {
   "clear-aligners-jamshedpur": {
     title: "Clear Aligners in Jamshedpur",
     seoTitle: "Clear Aligners in Jamshedpur | F&H Dental Clinic",
-    metaDescription:
-      "Learn about clear aligner treatment at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur. Enquire about teeth alignment consultations.",
+    metaDescription: "Learn about clear aligner treatment at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur. Enquire about teeth alignment consultations.",
     subtitle: "Learn about modern options for teeth alignment.",
-    description:
-      "Clear aligners are removable transparent trays designed to gradually move teeth. F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur offers consultations to help patients understand teeth alignment options and treatment suitability.",
+    description: "Clear aligners are removable transparent trays designed to gradually move teeth. F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur offers consultations to help patients understand teeth alignment options and treatment suitability.",
     sections: [
       {
         heading: "What are clear aligners?",
@@ -69,28 +66,144 @@ const treatments = {
 
   "dental-braces-jamshedpur": {
     title: "Dental Braces in Jamshedpur",
-    seoTitle: "Dental Braces in Jamshedpur | F&H Dental Clinic",
-    metaDescription:
-      "Explore dental braces and orthodontic consultation options at F&H Aligners & Implant Dental Clinic in Jamshedpur.",
-    subtitle: "Understand orthodontic treatment for teeth alignment.",
-    description:
-      "Dental braces are orthodontic appliances used to correct different teeth alignment and bite concerns. Enquire about orthodontic consultation options at F&H Aligners & Implant Dental Clinic in Jamshedpur.",
+    seoTitle: "Dental Braces & Orthodontist in Jamshedpur | F&H Dental Clinic",
+    metaDescription: "Explore braces treatment in Jamshedpur at F&H Aligners & Implant Dental Clinic, Bistupur. Enquire about orthodontic consultations for teeth alignment.",
+    subtitle: "Explore orthodontic options for properly aligned teeth.",
+    description: "Dental braces are orthodontic appliances used to gradually correct teeth alignment and certain bite concerns. If you are looking for braces treatment in Jamshedpur, F&H Aligners & Implant Dental Clinic in Bistupur offers consultations to help you understand available orthodontic options.",
     sections: [
       {
         heading: "What are dental braces?",
-        text: "Dental braces use brackets, wires or other components to apply controlled forces that gradually move teeth into planned positions."
+        text: "Dental braces are orthodontic appliances that use brackets, wires or other components to apply controlled forces and gradually move teeth into planned positions."
       },
       {
-        heading: "What problems can braces address?",
-        text: "Depending on the case, braces may help manage crowded teeth, gaps, certain bite problems and alignment concerns."
+        heading: "Braces treatment in Jamshedpur",
+        text: "Braces treatment may be recommended for crowded teeth, gaps, irregular alignment and certain bite problems. The orthodontic approach depends on the patient's age, dental condition and treatment requirements."
       },
       {
-        heading: "How does braces treatment work?",
-        text: "The process usually involves an orthodontic assessment, treatment planning, placement of the braces and regular adjustment appointments."
+        heading: "Who may need orthodontic treatment?",
+        text: "People with crowded teeth, spacing concerns, overlapping teeth or certain bite irregularities may benefit from an orthodontic assessment. A qualified orthodontist determines the appropriate treatment."
       },
       {
-        heading: "How can you care for braces?",
-        text: "Maintaining good oral hygiene is particularly important during orthodontic treatment. Follow brushing, cleaning and dietary instructions provided by your dental professional."
+        heading: "Types of dental braces",
+        text: "Different orthodontic appliances may be available depending on the case, including conventional metal braces and other braces systems. Your orthodontist can explain the suitable options after examination."
+      },
+      {
+        heading: "What is the braces treatment process?",
+        text: "Treatment generally starts with an orthodontic examination and assessment of tooth alignment and bite. This is followed by treatment planning, placement of the braces and periodic follow-up appointments."
+      },
+      {
+        heading: "Braces versus clear aligners",
+        text: "Braces and clear aligners are different orthodontic approaches. Their suitability depends on the complexity of the alignment concern, patient requirements and clinical assessment."
+      },
+      {
+        heading: "How to maintain oral hygiene with braces",
+        text: "Brush carefully around brackets and wires, clean between teeth as advised and attend scheduled orthodontic appointments. Follow your dental professional's instructions about food and appliance care."
+      },
+      {
+        heading: "Orthodontic consultation in Bistupur",
+        text: "A consultation at F&H Aligners & Implant Dental Clinic can help you understand your teeth alignment concerns and the orthodontic options that may be suitable for you."
+      }
+    ]
+  },
+
+  "general-dental-care-jamshedpur": {
+    title: "General Dental Care in Jamshedpur",
+    seoTitle: "General Dentist & Dental Care in Jamshedpur | F&H Dental Clinic",
+    metaDescription: "Looking for general dental care in Jamshedpur? Explore dental check-ups, consultations, preventive care and teeth cleaning at F&H Dental Clinic, Bistupur.",
+    subtitle: "Everyday dental care for healthier teeth and gums.",
+    description: "General dental care focuses on maintaining oral health through regular examinations, dental consultations and preventive care. F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur provides consultations to help patients understand their dental health and available treatment options.",
+    sections: [
+      {
+        heading: "What is general dental care?",
+        text: "General dental care includes routine dental examinations, oral health assessments and treatments that help maintain healthy teeth and gums. Regular visits can help identify dental concerns at an early stage."
+      },
+      {
+        heading: "General dental check-up in Jamshedpur",
+        text: "A dental check-up generally involves examining the teeth, gums and other parts of the mouth. Your dentist may identify cavities, gum concerns, tooth wear or other conditions that require attention."
+      },
+      {
+        heading: "Preventive dental care",
+        text: "Preventive dental care includes maintaining proper oral hygiene, professional cleaning when recommended and following appropriate dental advice to reduce the risk of common oral health problems."
+      },
+      {
+        heading: "Teeth cleaning and polishing",
+        text: "Professional teeth cleaning may help remove plaque and hardened deposits that regular brushing cannot remove. Your dentist can assess whether scaling and polishing are appropriate for your oral health."
+      },
+      {
+        heading: "When should you visit a dentist?",
+        text: "You should consider a dental consultation for toothache, sensitivity, bleeding gums, visible cavities, bad breath or routine oral health assessment. Do not delay evaluation of persistent dental symptoms."
+      },
+      {
+        heading: "Dental consultation in Bistupur",
+        text: "A consultation helps your dentist understand your concerns, examine your oral health and explain suitable treatment options based on your individual needs."
+      }
+    ]
+  },
+
+  "full-mouth-rehabilitation-jamshedpur": {
+    title: "Full Mouth Rehabilitation in Jamshedpur",
+    seoTitle: "Full Mouth Rehabilitation in Jamshedpur | F&H Dental Clinic",
+    metaDescription: "Explore full mouth rehabilitation in Jamshedpur at F&H Aligners & Implant Dental Clinic, Bistupur. Enquire about restorative dental consultations and treatment planning.",
+    subtitle: "A comprehensive approach to restoring oral health and function.",
+    description: "Full mouth rehabilitation is a comprehensive dental treatment approach designed to address multiple concerns involving teeth, bite and oral function. At F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur, patients can enquire about consultations to understand their restorative dental treatment options.",
+    sections: [
+      {
+        heading: "What is full mouth rehabilitation?",
+        text: "Full mouth rehabilitation, also called full mouth reconstruction, involves planning dental procedures to address multiple oral health concerns. The treatment plan is based on the condition of the teeth, gums, bite and supporting structures."
+      },
+      {
+        heading: "Who may need full mouth rehabilitation?",
+        text: "It may be considered for individuals with multiple damaged or missing teeth, extensive tooth wear, difficulty chewing or several restorative dental concerns. A complete dental examination is necessary to determine suitability."
+      },
+      {
+        heading: "Treatments that may be included",
+        text: "Depending on the clinical condition, a treatment plan may involve dental crowns, bridges, fillings, root canal treatment, dental implants or other restorative procedures. Not every patient requires all these treatments."
+      },
+      {
+        heading: "How is the treatment planned?",
+        text: "Treatment planning generally begins with a detailed oral examination and review of dental history. Your dentist may recommend appropriate imaging and assessments before explaining the proposed treatment stages."
+      },
+      {
+        heading: "Restoring chewing function and dental appearance",
+        text: "Full mouth rehabilitation aims to address oral health, tooth function and the appearance of the smile. The specific goals and expected outcomes depend on each patient's dental condition."
+      },
+      {
+        heading: "Why is professional assessment important?",
+        text: "Comprehensive treatment may involve multiple procedures and stages. Professional assessment helps establish priorities and create a treatment plan suited to the patient's needs."
+      }
+    ]
+  },
+
+  "dental-fillings-jamshedpur": {
+    title: "Dental Fillings in Jamshedpur",
+    seoTitle: "Dental Fillings & Composite Fillings in Jamshedpur | F&H Dental Clinic",
+    metaDescription: "Looking for dental fillings in Jamshedpur? Learn about composite and tooth-coloured fillings at F&H Aligners & Implant Dental Clinic in Bistupur.",
+    subtitle: "Understand treatment options for cavities and damaged teeth.",
+    description: "Dental fillings are used to restore teeth affected by cavities or certain types of minor damage. F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur provides dental consultations to assess tooth damage and explain suitable restorative options.",
+    sections: [
+      {
+        heading: "What are dental fillings?",
+        text: "Dental fillings are restorative materials used to repair teeth affected by decay or certain forms of damage. The choice of filling material depends on the location and extent of the affected area."
+      },
+      {
+        heading: "Composite fillings in Jamshedpur",
+        text: "Composite fillings are tooth-coloured restorative materials used to repair selected cavities and minor tooth damage. Their colour can be matched to the natural appearance of teeth."
+      },
+      {
+        heading: "What are tooth-coloured fillings?",
+        text: "Tooth-coloured fillings are designed to blend with the surrounding natural tooth structure. A dentist can explain whether composite material is appropriate for a particular tooth."
+      },
+      {
+        heading: "When might a dental filling be required?",
+        text: "A filling may be recommended when a tooth has a cavity or certain types of minor damage. The dentist examines the affected tooth to determine the extent of the problem and the appropriate restoration."
+      },
+      {
+        heading: "What happens during a dental filling procedure?",
+        text: "The procedure generally involves examining the tooth, removing decayed tissue when necessary, preparing the area and placing the selected restorative material. The exact process depends on the tooth and the extent of damage."
+      },
+      {
+        heading: "Why should cavities be assessed early?",
+        text: "Untreated tooth decay can progress and may require more extensive treatment. A dental examination helps identify the condition and determine an appropriate treatment option."
       }
     ]
   },
@@ -98,11 +211,9 @@ const treatments = {
   "cosmetic-dentistry-jamshedpur": {
     title: "Cosmetic Dentistry in Jamshedpur",
     seoTitle: "Cosmetic Dentistry & Veneers in Jamshedpur | F&H Dental Clinic",
-    metaDescription:
-      "Explore cosmetic dentistry and dental veneers in Jamshedpur at F&H Aligners & Implant Dental Clinic in Bistupur. Enquire about a dental consultation.",
+    metaDescription: "Explore cosmetic dentistry and dental veneers in Jamshedpur at F&H Aligners & Implant Dental Clinic in Bistupur. Enquire about a dental consultation.",
     subtitle: "Explore dental treatments focused on smile appearance.",
-    description:
-      "Cosmetic dentistry includes dental procedures intended to improve the appearance of teeth and smiles. Patients exploring veneers in Jamshedpur can enquire about dental veneer consultations, teeth whitening and other cosmetic dental options at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur.",
+    description: "Cosmetic dentistry includes dental procedures intended to improve the appearance of teeth and smiles. Patients exploring veneers in Jamshedpur can enquire about dental veneer consultations, teeth whitening and other cosmetic dental options at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur.",
     sections: [
       {
         heading: "What is cosmetic dentistry?",
@@ -130,11 +241,9 @@ const treatments = {
   "dental-veneers-jamshedpur": {
     title: "Dental Veneers in Jamshedpur",
     seoTitle: "Dental Veneers in Jamshedpur | F&H Dental Clinic",
-    metaDescription:
-      "Learn about dental veneers in Jamshedpur at F&H Aligners & Implant Dental Clinic in Bistupur. Enquire about a cosmetic dentistry consultation.",
+    metaDescription: "Learn about dental veneers in Jamshedpur at F&H Aligners & Implant Dental Clinic in Bistupur. Enquire about a cosmetic dentistry consultation.",
     subtitle: "Explore dental veneer options for improving smile appearance.",
-    description:
-      "Dental veneers are thin coverings designed to improve the appearance of selected teeth. If you are exploring veneers in Jamshedpur, F&H Aligners & Implant Dental Clinic in Bistupur offers consultations to help you understand treatment options and suitability.",
+    description: "Dental veneers are thin coverings designed to improve the appearance of selected teeth. If you are exploring veneers in Jamshedpur, F&H Aligners & Implant Dental Clinic in Bistupur offers consultations to help you understand treatment options and suitability.",
     sections: [
       {
         heading: "What are dental veneers?",
@@ -162,11 +271,9 @@ const treatments = {
   "smile-makeover-jamshedpur": {
     title: "Smile Makeover in Jamshedpur",
     seoTitle: "Smile Makeover in Jamshedpur | F&H Dental Clinic",
-    metaDescription:
-      "Discover personalized smile makeover options at F&H Aligners & Implant Dental Clinic in Jamshedpur. Enquire about a consultation.",
+    metaDescription: "Discover personalized smile makeover options at F&H Aligners & Implant Dental Clinic in Jamshedpur. Enquire about a consultation.",
     subtitle: "Explore personalized options to improve your smile.",
-    description:
-      "A smile makeover may involve one or more cosmetic or restorative dental procedures planned according to individual dental needs. Enquire about smile makeover consultations at F&H Aligners & Implant Dental Clinic in Jamshedpur.",
+    description: "A smile makeover may involve one or more cosmetic or restorative dental procedures planned according to individual dental needs. Enquire about smile makeover consultations at F&H Aligners & Implant Dental Clinic in Jamshedpur.",
     sections: [
       {
         heading: "What is a smile makeover?",
@@ -190,11 +297,9 @@ const treatments = {
   "teeth-whitening-jamshedpur": {
     title: "Teeth Whitening in Jamshedpur",
     seoTitle: "Teeth Whitening in Jamshedpur | F&H Dental Clinic",
-    metaDescription:
-      "Learn about professional teeth whitening options at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur.",
+    metaDescription: "Learn about professional teeth whitening options at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur.",
     subtitle: "Learn about professional teeth whitening options.",
-    description:
-      "Professional teeth whitening is a dental procedure intended to reduce certain types of tooth discolouration. Contact F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur to enquire about consultation options.",
+    description: "Professional teeth whitening is a dental procedure intended to reduce certain types of tooth discolouration. Contact F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur to enquire about consultation options.",
     sections: [
       {
         heading: "What is professional teeth whitening?",
@@ -218,11 +323,9 @@ const treatments = {
   "root-canal-treatment-jamshedpur": {
     title: "Root Canal Treatment in Jamshedpur",
     seoTitle: "Root Canal Treatment in Jamshedpur | F&H Dental Clinic",
-    metaDescription:
-      "Learn about root canal treatment at F&H Aligners & Implant Dental Clinic in Jamshedpur. Enquire about a dental examination and consultation.",
+    metaDescription: "Learn about root canal treatment at F&H Aligners & Implant Dental Clinic in Jamshedpur. Enquire about a dental examination and consultation.",
     subtitle: "Understand treatment for an infected or damaged tooth.",
-    description:
-      "Root canal treatment is used to treat problems affecting the pulp inside a tooth. Enquire about dental examination and treatment options at F&H Aligners & Implant Dental Clinic in Jamshedpur.",
+    description: "Root canal treatment is used to treat problems affecting the pulp inside a tooth. Enquire about dental examination and treatment options at F&H Aligners & Implant Dental Clinic in Jamshedpur.",
     sections: [
       {
         heading: "What is root canal treatment?",
@@ -237,8 +340,8 @@ const treatments = {
         text: "The procedure generally involves local anaesthesia, removal of affected pulp tissue, cleaning and sealing the canals. A suitable final restoration may also be recommended."
       },
       {
-        heading: "Painless dentistry and comfortable dental care",
-        text: "At F&H Aligners & Implant Dental Clinic, patients can discuss dental anxiety, discomfort and treatment concerns with their dentist. Local anaesthesia and appropriate pain-management approaches may be used when clinically suitable to help make dental procedures more comfortable. The experience varies depending on the procedure and individual condition."
+        heading: "Comfort-focused root canal treatment",
+        text: "At F&H Aligners & Implant Dental Clinic, root canal treatment is planned with attention to patient comfort at every stage. Local anaesthesia may be used when clinically appropriate to help minimise discomfort during the procedure. Our dental team also considers individual concerns and explains each step to help patients feel informed and at ease throughout their treatment. The experience may vary depending on the individual condition."
       },
       {
         heading: "Why should dental problems be assessed early?",
@@ -252,8 +355,16 @@ function Treatment() {
   const { slug } = useParams();
   const treatment = treatments[slug];
 
+  const whatsappLink = `https://wa.me/919122266733?text=${encodeURIComponent(
+    `Hello, I would like to enquire about ${
+      treatment?.title || "a dental treatment"
+    } at F&H Aligners & Implant Dental Clinic. Please share the details.`
+  )}`;
+
+  // SEO.jsx manages the page title, description and canonical URL.
+  // This effect only adds treatment-page structured data.
   useEffect(() => {
-    if (!treatment) return;
+    if (!treatment) return undefined;
 
     const pageUrl = `${SITE_URL}/treatments/${slug}`;
 
@@ -264,7 +375,7 @@ function Treatment() {
       description: treatment.metaDescription,
       url: pageUrl,
       about: {
-        "@type": "MedicalProcedure",
+        "@type": "Thing",
         name: treatment.title.replace(" in Jamshedpur", "")
       },
       breadcrumb: {
@@ -292,7 +403,7 @@ function Treatment() {
       }
     };
 
-    document.head
+    document
       .querySelectorAll('script[data-treatment-schema="true"]')
       .forEach((script) => script.remove());
 
@@ -325,21 +436,17 @@ function Treatment() {
           </div>
 
           <h1>{treatment.title}</h1>
-
-          <p className="treatment-subtitle">
-            {treatment.subtitle}
-          </p>
-
-          <p className="treatment-intro">
-            {treatment.description}
-          </p>
+          <p className="treatment-subtitle">{treatment.subtitle}</p>
+          <p className="treatment-intro">{treatment.description}</p>
 
           <a
-            href="tel:+919122266733"
+            href={whatsappLink}
+            target="_blank"
+            rel="noopener noreferrer"
             className="treatment-cta"
-            aria-label="Call F&H Dental Clinic to enquire about this treatment"
+            aria-label={`Enquire about ${treatment.title} on WhatsApp`}
           >
-            Enquire Now
+            <FaWhatsapp /> Enquire on WhatsApp
           </a>
         </div>
       </section>
@@ -352,40 +459,26 @@ function Treatment() {
           </h2>
 
           {treatment.sections.map((section) => (
-            <article
-              className="treatment-section"
-              key={section.heading}
-            >
+            <article className="treatment-section" key={section.heading}>
               <h3>{section.heading}</h3>
               <p>{section.text}</p>
             </article>
           ))}
 
           <div className="treatment-contact">
-            <h2>
-              Looking for Dental Care in Jamshedpur?
-            </h2>
-
+            <h2>Looking for Dental Care in Jamshedpur?</h2>
             <p>
-              Contact F&amp;H Aligners &amp; Implant Dental Clinic
-              in Bistupur, Jamshedpur to enquire about a dental
-              consultation.
+              Contact F&amp;H Aligners &amp; Implant Dental Clinic in Bistupur,
+              Jamshedpur to enquire about a dental consultation.
             </p>
-
-            <a href="tel:+919122266733">
-              Call +91 91222 66733
-            </a>
-
-            <Link to="/contact">
-              Visit Contact Page
-            </Link>
+            <a href="tel:+919122266733">Call +91 91222 66733</a>
+            <Link to="/contact">Visit Contact Page</Link>
           </div>
 
           <p className="treatment-disclaimer">
-            The information on this page is for general
-            educational purposes only. Treatment suitability,
-            procedures and outcomes vary between individuals.
-            Consult a qualified dental professional for advice
+            The information on this page is for general educational purposes
+            only. Treatment suitability, procedures and outcomes vary between
+            individuals. Consult a qualified dental professional for advice
             about your dental condition.
           </p>
         </div>
