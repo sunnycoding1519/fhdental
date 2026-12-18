@@ -854,3 +854,185 @@
     transition: none;
   }
 }
+
+/* =========================================================
+   MOBILE TREATMENT DROPDOWN — RESPONSIVE FIX
+========================================================= */
+
+@media (max-width: 900px) {
+
+  /* Keep the drawer scrollable */
+  .nav-menu {
+    box-sizing: border-box;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 40px;
+  }
+
+  /* Treatment navigation wrapper */
+  .nav-menu .treatment-nav {
+    display: block;
+    width: 100%;
+    flex-shrink: 0;
+  }
+
+  /* Treatment dropdown toggle */
+  .nav-menu .treatment-toggle {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 52px;
+    padding: 15px 5px;
+    margin: 0;
+    color: var(--nav-ivory);
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .nav-menu .treatment-toggle svg {
+    flex-shrink: 0;
+    margin-left: 12px;
+    font-size: 12px;
+  }
+
+  .nav-menu .treatment-open .treatment-toggle {
+    color: var(--nav-gold-light);
+  }
+
+  /* Expandable dropdown */
+  .nav-menu .treatment-dropdown {
+    position: static;
+    display: none;
+    width: 100%;
+    max-height: 45vh;
+    max-height: 45dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 16px 13px;
+    margin: 8px 0 12px;
+    background: rgba(0, 0, 0, 0.28);
+    border: 1px solid rgba(199, 160, 70, 0.22);
+    border-radius: 10px;
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .nav-menu .treatment-open .treatment-dropdown {
+    display: block;
+  }
+
+  /* Dropdown heading */
+  .nav-menu .treatment-dropdown-header {
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+  }
+
+  .nav-menu .treatment-dropdown-header > span {
+    font-size: 9px;
+  }
+
+  .nav-menu .treatment-dropdown-header h3 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .nav-menu .treatment-dropdown-header p {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  /* Treatment groups */
+  .nav-menu .treatment-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .nav-menu .treatment-group {
+    min-width: 0;
+  }
+
+  .nav-menu .treatment-group h4 {
+    margin-bottom: 7px;
+    color: var(--nav-gold-light);
+    font-size: 12px;
+  }
+
+  /* Treatment links */
+  .nav-menu .treatment-group a {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 4px;
+    color: rgba(250, 248, 243, 0.78);
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.045);
+    font-size: 12px;
+    line-height: 1.5;
+    white-space: normal;
+  }
+
+  .nav-menu .treatment-group a:hover,
+  .nav-menu .treatment-group a.active {
+    padding-left: 9px;
+    color: var(--nav-gold-light);
+    background: rgba(199, 160, 70, 0.06);
+  }
+
+  /* View all treatments */
+  .nav-menu .all-treatments-link {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 4px 5px !important;
+    margin-top: 13px;
+    color: var(--nav-gold-light) !important;
+    border-top: 1px solid rgba(199, 160, 70, 0.22);
+    border-bottom: none;
+    font-size: 12px !important;
+  }
+
+  /* Appointment button spacing */
+  .nav-menu .mobile-drawer-btn {
+    flex-shrink: 0;
+    min-height: 46px;
+    margin-top: 18px;
+  }
+}
+
+/* Smaller phones */
+@media (max-width: 480px) {
+  .nav-menu {
+    width: min(315px, 88%);
+  }
+
+  .nav-menu .treatment-dropdown {
+    max-height: 42dvh;
+    padding: 13px 11px;
+  }
+
+  .nav-menu .treatment-grid {
+    gap: 13px;
+  }
+
+  .nav-menu .treatment-group a {
+    font-size: 11px;
+    padding: 8px 3px;
+  }
+}

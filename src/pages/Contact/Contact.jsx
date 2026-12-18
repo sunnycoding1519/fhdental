@@ -24,8 +24,6 @@ function Contact() {
 
   return (
     <>
-      {/* CONTACT HERO */}
-
       <section
         className="contact-hero"
         style={{ backgroundImage: `url(${heroImage})` }}
@@ -63,11 +61,8 @@ function Contact() {
         </div>
       </section>
 
-      {/* CONTACT SECTION */}
-
       <section className="contact-section" id="contact">
         <div className="container">
-
           <div className="contact-heading">
             <span className="contact-section-label">
               WE ARE HERE FOR YOU
@@ -86,11 +81,7 @@ function Contact() {
           </div>
 
           <div className="contact-main-grid">
-
-            {/* LEFT: CLINIC INFORMATION */}
-
             <div className="contact-details-column">
-
               <div className="contact-intro-card">
                 <div className="contact-intro-icon">
                   <FaTooth />
@@ -110,9 +101,6 @@ function Contact() {
               </div>
 
               <div className="contact-glass-info">
-
-                {/* CLINIC ADDRESS */}
-
                 <div className="contact-info-item">
                   <div className="contact-info-icon">
                     <FaMapMarkerAlt />
@@ -129,10 +117,10 @@ function Contact() {
                     </address>
 
                     <a
-                      href="https://www.google.com/maps/dir/?api=1&destination=F%26H+Aligners+and+Implant+Dental+Clinic%2C+Chowdhary+Rd%2C+Ram+Das+Bhatta%2C+Bistupur%2C+Jamshedpur%2C+Jharkhand+831001"
+                      href="https://maps.app.goo.gl/BM2AaqicsUFF4cAu6"
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label="Get directions to F&H Dental Clinic"
+                      aria-label="View F&H Dental Clinic on Google Maps"
                     >
                       Get Directions <FaArrowRight />
                     </a>
@@ -140,8 +128,6 @@ function Contact() {
                 </div>
 
                 <div className="contact-info-divider"></div>
-
-                {/* PHONE NUMBER */}
 
                 <div className="contact-info-item">
                   <div className="contact-info-icon">
@@ -160,8 +146,6 @@ function Contact() {
 
                 <div className="contact-info-divider"></div>
 
-                {/* EMAIL ADDRESS */}
-
                 <div className="contact-info-item">
                   <div className="contact-info-icon">
                     <FaEnvelope />
@@ -179,8 +163,6 @@ function Contact() {
 
                 <div className="contact-info-divider"></div>
 
-                {/* CLINIC SCHEDULE */}
-
                 <div className="contact-info-item">
                   <div className="contact-info-icon">
                     <FaClock />
@@ -194,18 +176,14 @@ function Contact() {
                     <p>Sunday: 11 AM – 6 PM</p>
 
                     <p className="contact-hours-note">
-                      Please contact our team to confirm appointment availability
+                      Please contact our team to confirm appointment availability.
                     </p>
                   </div>
                 </div>
-
               </div>
             </div>
 
-            {/* RIGHT: WHATSAPP ENQUIRY PANEL */}
-
             <div className="contact-form-panel whatsapp-contact-panel">
-
               <div className="contact-form-heading">
                 <span>WHATSAPP APPOINTMENT ENQUIRY</span>
 
@@ -222,7 +200,6 @@ function Contact() {
               </div>
 
               <div className="whatsapp-contact-content">
-
                 <div className="whatsapp-contact-icon">
                   <FaWhatsapp />
                 </div>
@@ -250,16 +227,11 @@ function Contact() {
                 <span className="whatsapp-contact-note">
                   Direct WhatsApp appointment enquiry
                 </span>
-
               </div>
             </div>
-
           </div>
 
-          {/* GOOGLE MAP */}
-
           <div className="contact-map-section">
-
             <div className="contact-map-heading">
               <span>FIND US</span>
               <h3>Visit Our Clinic</h3>
@@ -274,9 +246,7 @@ function Contact() {
                 referrerPolicy="no-referrer-when-downgrade"
               ></iframe>
             </div>
-
           </div>
-
         </div>
       </section>
     </>

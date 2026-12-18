@@ -4,21 +4,21 @@ import { useLocation } from "react-router-dom";
 
 const SITE_URL = "https://www.fhalignersanddentalclinic.com";
 
+const OG_IMAGE = `${SITE_URL}/fh-clinic-reception.png`;
+
 const defaultSEO = {
   title:
     "Best Dental Clinic in Jamshedpur | F&H Aligners & Implant Dental Clinic",
   description:
-    "Looking for a dentist in Jamshedpur? Visit F&H Aligners & Implant Dental Clinic in Bistupur for dental implants, clear aligners, braces, cosmetic dentistry and personalized dental care.",
+    "F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur offers dental implants, Invisalign, clear aligners, braces and cosmetic dentistry.",
 };
-
-const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
 
 const pageSEO = {
   "/": {
     title:
       "Best Dental Clinic in Jamshedpur | F&H Aligners & Implant Dental Clinic",
     description:
-      "Looking for a dentist in Jamshedpur? Visit F&H Aligners & Implant Dental Clinic in Bistupur for dental implants, clear aligners, braces, cosmetic dentistry, teeth whitening and comprehensive dental care.",
+      "F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur offers dental implants, Invisalign, clear aligners, braces and cosmetic dentistry.",
   },
 
   "/about": {
@@ -220,14 +220,14 @@ function SEO() {
       pageType = "article";
     }
 
-    // Use default metadata for unknown routes.
-    // Unknown routes remain noindex.
+    // Default metadata for unknown routes
+    // Unknown routes remain noindex
     seo = seo || defaultSEO;
 
     const title = seo.title;
     const description = seo.description;
 
-    // Canonical URL for the current path
+    // Canonical URL
     const canonicalURL = `${SITE_URL}${pathname}`;
 
     // Browser title
@@ -257,12 +257,19 @@ function SEO() {
     updateMeta("property", "og:url", canonicalURL);
     updateMeta("property", "og:type", pageType);
     updateMeta("property", "og:image", OG_IMAGE);
+
     updateMeta(
       "property",
       "og:image:alt",
       "F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur"
     );
-    updateMeta("property", "og:site_name", "F&H Dental Clinic");
+
+    updateMeta(
+      "property",
+      "og:site_name",
+      "F&H Aligners & Implant Dental Clinic"
+    );
+
     updateMeta("property", "og:locale", "en_IN");
 
     // Twitter metadata

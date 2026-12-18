@@ -6,7 +6,24 @@ function ScrollToTop() {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    if (hash === "#gallery") {
+    if (hash) {
+      const scrollToSection = () => {
+        const element = document.getElementById(
+          decodeURIComponent(hash.substring(1))
+        );
+
+        if (element) {
+          element.scrollIntoView({
+            behavior: "smooth",
+            block: "start",
+          });
+        }
+      };
+
+      requestAnimationFrame(() => {
+        requestAnimationFrame(scrollToSection);
+      });
+
       return;
     }
 

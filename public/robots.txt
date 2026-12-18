@@ -1,4 +1,5 @@
+
 User-agent: *
 Allow: /
 
-Sitemap: https://fhalignersanddentalclinic.com/sitemap.xml
+Sitemap: https://www.fhalignersanddentalclinic.com/sitemap.xml

@@ -589,30 +589,25 @@ function Hero() {
               <span>from the Director</span>
             </h2>
 
-            <p>
-              At F&H Aligners & Implant Dental Clinic, we believe
-              exceptional dentistry is about more than treating
-              teeth—it is about transforming confidence, enhancing
-              quality of life and delivering an experience that
-              reflects high standards of care.
-            </p>
+           <p>
+  At F&amp;H Aligners &amp; Implant Dental Clinic in Bistupur,
+  Jamshedpur, we believe dental care should be built around
+  each patient's needs, comfort and smile goals.
+</p>
 
-            <p>
-              Every patient who walks through our doors deserves
-              honesty, comfort, precision and personalized
-              attention. By combining digital dentistry,
-              evidence-based treatment and modern technology,
-              our goal is to provide care tailored to every
-              individual.
-            </p>
+<p>
+  Our approach combines personalized treatment planning,
+  clear communication and modern dental techniques to help
+  patients understand their options and make informed
+  decisions about their oral health.
+</p>
 
-            <p>
-              Whether you are considering Invisalign, clear aligners,
-              dental braces, dental implants, smile designing,
-              root canal treatment or oral and maxillofacial surgery,
-              our commitment remains focused on personalized
-              dental care and helping you understand your treatment options.
-            </p>
+<p>
+  Whether you are considering Invisalign, clear aligners,
+  dental braces, dental implants, smile designing or other
+  dental treatments, our focus remains on providing
+  individualized care and guidance.
+</p>
 
             <div className="director-sign">
               <h3>Dr. Fida</h3>

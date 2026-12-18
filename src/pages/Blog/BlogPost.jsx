@@ -18,18 +18,16 @@ import fullMouthRehabilitationImage from "../../assets/images/blog/Full Mouth Re
 
 import "./BlogPost.css";
 
-// IMPORTANT:
 // Keep this identical to the canonical domain configured in SEO.jsx.
-// Verify your www/non-www redirect before changing it.
 const SITE_URL = "https://www.fhalignersanddentalclinic.com";
 
 const articles = {
   "clear-aligners-vs-braces": {
     title: "Clear Aligners vs Braces: Which Is Right for You?",
     category: "Orthodontics",
-    date: "December 18, 2026",
-    datePublished: "2026-12-18",
-    dateModified: "2026-12-18",
+    date: "November 23, 2026",
+    datePublished: "2026-11-23",
+    dateModified: "2026-11-23",
     readTime: "6 min read",
     image: clearAlignersImage,
     description:
@@ -69,9 +67,9 @@ const articles = {
   "dental-implants-guide": {
     title: "Dental Implants: A Guide to Replacing Missing Teeth",
     category: "Dental Implants",
-    date: "December 18, 2026",
-    datePublished: "2026-12-18",
-    dateModified: "2026-12-18",
+    date: "November 26, 2026",
+    datePublished: "2026-11-26",
+    dateModified: "2026-11-26",
     readTime: "7 min read",
     image: dentalImplantsImage,
     description:
@@ -111,9 +109,9 @@ const articles = {
   "root-canal-treatment-guide": {
     title: "Root Canal Treatment: What Patients Should Know",
     category: "General Dentistry",
-    date: "December 18, 2026",
-    datePublished: "2026-12-18",
-    dateModified: "2026-12-18",
+    date: "November 28, 2026",
+    datePublished: "2026-11-28",
+    dateModified: "2026-11-28",
     readTime: "5 min read",
     image: rootCanalImage,
     description:
@@ -153,9 +151,9 @@ const articles = {
   "importance-of-regular-dental-checkups": {
     title: "Why Regular Dental Check-ups Matter for Your Oral Health",
     category: "Oral Hygiene",
-    date: "December 18, 2026",
-    datePublished: "2026-12-18",
-    dateModified: "2026-12-18",
+    date: "November 30, 2026",
+    datePublished: "2026-11-30",
+    dateModified: "2026-11-30",
     readTime: "4 min read",
     image: regularCheckupImage,
     description:
@@ -194,9 +192,9 @@ const articles = {
   "professional-teeth-whitening-guide": {
     title: "Professional Teeth Whitening: What to Expect",
     category: "Cosmetic Dentistry",
-    date: "December 18, 2026",
-    datePublished: "2026-12-18",
-    dateModified: "2026-12-18",
+    date: "December 05, 2026",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
     readTime: "5 min read",
     image: teethWhiteningImage,
     description:
@@ -236,9 +234,9 @@ const articles = {
   "full-mouth-rehabilitation-guide": {
     title: "Full Mouth Rehabilitation: Understanding the Treatment",
     category: "Dental Rehabilitation",
-    date: "December 18, 2026",
-    datePublished: "2026-12-18",
-    dateModified: "2026-12-18",
+    date: "December 10, 2026",
+    datePublished: "2026-12-10",
+    dateModified: "2026-12-10",
     readTime: "7 min read",
     image: fullMouthRehabilitationImage,
     description:
