@@ -17,9 +17,10 @@ import {
 
 const doctors = [
   {
-    name: "Dr. Fida",
-    image: doctor2,
-    alt: "Dr. Fida, Invisalign Provider and Cosmetic Dentistry",
+  name: "Dr. Fida",
+image: doctor2,
+imageClass: "doctor-fida-photo",
+alt: "Dr. Fida, Invisalign Provider and Cosmetic Dentistry",
     tag: "Invisalign Provider",
     specialty: "Invisalign Provider & Cosmetic Dentistry",
     description: [

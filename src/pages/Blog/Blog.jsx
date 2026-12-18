@@ -24,7 +24,7 @@ const blogPosts = [
     title: "Clear Aligners vs Braces: Which Is Right for You?",
     slug: "clear-aligners-vs-braces",
     category: "Orthodontics",
-    date: "December 18, 2026",
+    date: "November 23, 2026",
     readTime: "6 min read",
     image: clearAlignersImage,
     excerpt:
@@ -35,7 +35,7 @@ const blogPosts = [
     title: "Dental Implants: A Guide to Replacing Missing Teeth",
     slug: "dental-implants-guide",
     category: "Dental Implants",
-    date: "December 18, 2026",
+    date: "November 26, 2026",
     readTime: "7 min read",
     image: dentalImplantsImage,
     excerpt:
@@ -45,7 +45,7 @@ const blogPosts = [
     title: "Root Canal Treatment: What Patients Should Know",
     slug: "root-canal-treatment-guide",
     category: "General Dentistry",
-    date: "December 18, 2026",
+    date: "November 28, 2026",
     readTime: "5 min read",
     image: rootCanalImage,
     excerpt:
@@ -55,7 +55,7 @@ const blogPosts = [
     title: "Why Regular Dental Check-ups Matter for Your Oral Health",
     slug: "importance-of-regular-dental-checkups",
     category: "Oral Hygiene",
-    date: "December 18, 2026",
+    date: "November 30, 2026",
     readTime: "4 min read",
     image: regularCheckupImage,
     excerpt:
@@ -65,7 +65,7 @@ const blogPosts = [
     title: "Professional Teeth Whitening: What to Expect",
     slug: "professional-teeth-whitening-guide",
     category: "Cosmetic Dentistry",
-    date: "December 18, 2026",
+    date: "December 05, 2026",
     readTime: "5 min read",
     image: teethWhiteningImage,
     excerpt:
@@ -75,7 +75,7 @@ const blogPosts = [
     title: "Full Mouth Rehabilitation: Understanding the Treatment",
     slug: "full-mouth-rehabilitation-guide",
     category: "Dental Rehabilitation",
-    date: "December 18, 2026",
+    date: "December 10, 2026",
     readTime: "7 min read",
     image: fullMouthRehabilitationImage,
     excerpt:
@@ -114,7 +114,12 @@ function Blog() {
     return matchesCategory && matchesSearch;
   });
 
-  // Avoid displaying the featured article twice in the default listing.
+  // Show the featured article only when it matches the active filters.
+  const showFeaturedPost =
+    featuredPost &&
+    filteredPosts.some((post) => post.slug === featuredPost.slug);
+
+  // Do not display the featured article twice in the article grid.
   const displayedPosts = filteredPosts.filter(
     (post) => post.slug !== featuredPost?.slug
   );
@@ -164,7 +169,7 @@ function Blog() {
       </section>
 
       {/* FEATURED ARTICLE */}
-      {featuredPost && (
+      {showFeaturedPost && (
         <section
           className="blog-featured blog-container"
           aria-label="Featured article"

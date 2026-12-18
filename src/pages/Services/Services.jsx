@@ -24,6 +24,8 @@ import category3 from "../../assets/images/gallery/fh-reception-branding.png";
 import doctor1 from "../../assets/images/doctor1.jpg";
 import doctor2 from "../../assets/images/doctor2.jpg";
 
+const SITE_URL = "https://www.fhalignersanddentalclinic.com";
+
 const Services = () => {
   /* =========================================================
      SERVICES PAGE STRUCTURED DATA
@@ -46,66 +48,75 @@ const Services = () => {
     schema.textContent = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "ItemList",
-      "name":
-        "Dental Services at F&H Aligners & Implant Dental Clinic",
-      "url":
-        "https://fhalignersanddentalclinic.com/services",
+      "name": "Dental Treatments at F&H Aligners & Implant Dental Clinic",
+      "url": `${SITE_URL}/services`,
       "numberOfItems": 11,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Dental Implants and Tooth Replacement",
+          "url": `${SITE_URL}/treatments/dental-implants-jamshedpur`,
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Clear Aligners and Invisalign",
+          "url": `${SITE_URL}/treatments/clear-aligners-jamshedpur`,
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Dental Braces and Orthodontics",
+          "url": `${SITE_URL}/treatments/dental-braces-jamshedpur`,
         },
         {
           "@type": "ListItem",
           "position": 4,
           "name": "General Dental Care",
+          "url": `${SITE_URL}/treatments/general-dental-care-jamshedpur`,
         },
         {
           "@type": "ListItem",
           "position": 5,
           "name": "Full Mouth Rehabilitation",
+          "url": `${SITE_URL}/treatments/full-mouth-rehabilitation-jamshedpur`,
         },
         {
           "@type": "ListItem",
           "position": 6,
-          "name": "Dental Fillings and Composite Fillings",
+          "name": "Dental Fillings",
+          "url": `${SITE_URL}/treatments/dental-fillings-jamshedpur`,
         },
         {
           "@type": "ListItem",
           "position": 7,
-          "name": "Cosmetic Dentistry and Smile Makeover",
+          "name": "Cosmetic Dentistry",
+          "url": `${SITE_URL}/treatments/cosmetic-dentistry-jamshedpur`,
         },
         {
           "@type": "ListItem",
           "position": 8,
           "name": "Dental Veneers",
+          "url": `${SITE_URL}/treatments/dental-veneers-jamshedpur`,
         },
         {
           "@type": "ListItem",
           "position": 9,
-          "name": "Professional Teeth Whitening",
+          "name": "Smile Makeover",
+          "url": `${SITE_URL}/treatments/smile-makeover-jamshedpur`,
         },
         {
           "@type": "ListItem",
           "position": 10,
-          "name": "Root Canal Treatment",
+          "name": "Professional Teeth Whitening",
+          "url": `${SITE_URL}/treatments/teeth-whitening-jamshedpur`,
         },
         {
           "@type": "ListItem",
           "position": 11,
-          "name": "Preventive Dental Care and Dental Cleaning",
+          "name": "Root Canal Treatment",
+          "url": `${SITE_URL}/treatments/root-canal-treatment-jamshedpur`,
         },
       ],
     });
@@ -155,9 +166,9 @@ const Services = () => {
               Explore personalized dental treatments at F&amp;H
               Aligners &amp; Implant Dental Clinic in Bistupur,
               Jamshedpur. Our services include dental implants,
-              permanent tooth replacement, clear aligners,
-              Invisalign, braces, dental veneers, teeth whitening,
-              smile makeovers, cosmetic dentistry and preventive
+              tooth replacement, clear aligners, Invisalign,
+              braces, dental veneers, teeth whitening, smile
+              makeovers, cosmetic dentistry and preventive
               dental care. Our team discusses suitable treatment
               options according to your individual dental needs.
             </p>
@@ -373,7 +384,7 @@ const Services = () => {
             <h2 id="restore-heading">
               Dental Implants &
               <br />
-              Permanent Tooth Replacement
+              Tooth Replacement
             </h2>
 
             <p>
@@ -424,8 +435,8 @@ const Services = () => {
                 for severely worn, damaged or compromised teeth.
               </p>
 
-              <Link to="/contact">
-                Enquire About Treatment
+              <Link to="/treatments/full-mouth-rehabilitation-jamshedpur">
+                Learn More
               </Link>
 
             </article>
@@ -442,8 +453,8 @@ const Services = () => {
                 minor damage.
               </p>
 
-              <Link to="/contact">
-                Enquire About Treatment
+              <Link to="/treatments/dental-fillings-jamshedpur">
+                Learn More
               </Link>
 
             </article>
@@ -717,8 +728,8 @@ const Services = () => {
                 identify dental concerns early.
               </p>
 
-              <Link to="/contact">
-                Book a Dental Check-up
+              <Link to="/treatments/general-dental-care-jamshedpur">
+                Learn More
               </Link>
 
             </article>
@@ -788,7 +799,7 @@ const Services = () => {
 
           </div>
 
-          {/* DOCTOR 1 */}
+          {/* DOCTOR 1 - DR. FIDA */}
 
           <div className="doctor-row reverse">
 
@@ -843,7 +854,7 @@ const Services = () => {
             </div>
           </div>
 
-          {/* DOCTOR 2 */}
+          {/* DOCTOR 2 - DR. HAZRA */}
 
           <div className="doctor-row">
 
@@ -893,10 +904,12 @@ const Services = () => {
           </div>
 
           <div className="doctor-heading doctor-more-link">
+
             <Link to="/doctor" className="doctor-btn">
               Meet All Our Doctors
               <FaArrowRight />
             </Link>
+
           </div>
 
         </div>
@@ -936,7 +949,7 @@ const Services = () => {
           <div className="additional-grid">
 
             <Link
-              to="/contact"
+              to="/treatments/general-dental-care-jamshedpur"
               className="additional-card"
             >
               <FaTooth />
@@ -952,7 +965,7 @@ const Services = () => {
             </Link>
 
             <Link
-              to="/contact"
+              to="/treatments/dental-fillings-jamshedpur"
               className="additional-card"
             >
               <FaTooth />
@@ -960,7 +973,7 @@ const Services = () => {
             </Link>
 
             <Link
-              to="/contact"
+              to="/treatments/dental-fillings-jamshedpur"
               className="additional-card"
             >
               <FaTooth />
@@ -968,7 +981,7 @@ const Services = () => {
             </Link>
 
             <Link
-              to="/contact"
+              to="/treatments/general-dental-care-jamshedpur"
               className="additional-card"
             >
               <FaTooth />
@@ -976,7 +989,7 @@ const Services = () => {
             </Link>
 
             <Link
-              to="/contact"
+              to="/treatments/general-dental-care-jamshedpur"
               className="additional-card"
             >
               <FaTooth />
@@ -1013,10 +1026,9 @@ const Services = () => {
 
               <p>
                 Whether you need a routine dental check-up,
-                clear aligners, permanent tooth replacement,
-                teeth whitening or a smile makeover, our team
-                is here to discuss personalized dental care
-                options in Jamshedpur.
+                clear aligners, tooth replacement, teeth whitening
+                or a smile makeover, our team is here to discuss
+                personalized dental care options in Jamshedpur.
               </p>
 
               <div className="cta-buttons">
@@ -1050,21 +1062,39 @@ const Services = () => {
                 </p>
 
                 <span>
-                  📍 Chowdhary Road, Ram Das Bhatta,
-                  Bistupur, Jamshedpur, Jharkhand 831001
+                  Chowdhary Rd, Ram Das Bhatta, Bistupur,
+                  Jamshedpur, Jharkhand 831001
                 </span>
 
                 <span>
-                  📞 +91 91222 66733
+                  +91 91222 66733
                 </span>
 
                 <span>
-                  🕘 Monday – Saturday: 10 AM – 8 PM
+                  Monday – Saturday: 10 AM – 8 PM
                 </span>
 
                 <span>
-                  🕘 Sunday: 11 AM – 6 PM
+                  Sunday: 11 AM – 6 PM
                 </span>
+
+                <a
+                  href="https://maps.app.goo.gl/BM2AaqicsUFF4cAu6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Get Directions
+                  <FaArrowRight />
+                </a>
+
+                <a
+                  href="https://wa.me/919122266733?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20dental%20treatments."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Enquire on WhatsApp
+                  <FaArrowRight />
+                </a>
 
               </div>
             </div>
