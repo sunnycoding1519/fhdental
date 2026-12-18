@@ -119,11 +119,7 @@ function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.8 }}
           >
-            Looking for a dentist in Jamshedpur? Visit F&H Aligners
-            & Implant Dental Clinic in Bistupur for personalized
-            dental care, including dental implants, clear aligners,
-            Invisalign, braces, teeth whitening, veneers and
-            cosmetic and restorative dentistry.
+          Looking for a dentist in Jamshedpur? Visit F&H Dental Clinic in Bistupur for implants, Invisalign, clear aligners, braces and cosmetic dentistry.
           </motion.p>
 
           <motion.div
