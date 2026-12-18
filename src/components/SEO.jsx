@@ -30,31 +30,31 @@ const pageSEO = {
   "/services": {
     title: "Dental Treatments & Services in Jamshedpur | F&H Dental Clinic",
     description:
-      "Explore dental treatments at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur, including dental implants, permanent tooth replacement, clear aligners, braces, veneers, teeth whitening and comfort-focused dental care.",
+      "Explore dental implants, clear aligners, braces, veneers and teeth whitening at F&H Dental Clinic in Bistupur, Jamshedpur.",
   },
 
   "/doctor": {
     title: "Meet Our Dental Specialists in Jamshedpur | F&H Dental Clinic",
     description:
-      "Meet the dental specialists at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur, including Dr. Fida, Dr. Hazra, Dr. Vasan and Dr. Dutta, offering care across aligners, implant dentistry, orthodontics and oral surgery.",
+      "Meet Dr. Fida, Dr. Hazra, Dr. Vasan and Dr. Dutta at F&H Dental Clinic in Bistupur, Jamshedpur.",
   },
 
   "/faq": {
     title: "Dental FAQs in Jamshedpur | F&H Dental Clinic",
     description:
-      "Get answers to common questions about dental implants, clear aligners, braces, veneers, teeth whitening, root canal treatment and other dental services at F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur.",
+      "Find answers about dental implants, aligners, braces, veneers, teeth whitening and root canal treatment at F&H Dental Clinic, Jamshedpur.",
   },
 
   "/contact": {
     title: "Contact F&H Dental Clinic in Bistupur, Jamshedpur",
     description:
-      "Get in touch with F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur, to book a dental consultation or enquire about dental implants, aligners, braces and other dental treatments.",
+      "Contact F&H Dental Clinic in Bistupur, Jamshedpur to enquire about dental implants, aligners, braces and other dental treatments.",
   },
 
   "/blog": {
     title: "Dental Health Blog & Expert Tips | F&H Dental Clinic Jamshedpur",
     description:
-      "Explore dental health articles, oral hygiene tips and helpful guides about clear aligners, dental implants, braces, root canal treatment and smile care from F&H Dental Clinic in Bistupur, Jamshedpur.",
+      "Read dental health guides about aligners, implants, braces, root canals and oral hygiene from F&H Dental Clinic in Jamshedpur.",
   },
 };
 
