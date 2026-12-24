@@ -498,7 +498,7 @@ function Treatment() {
   }
 
   return (
-    <main className="treatment-page">
+    <div className="treatment-page">
       <section className="treatment-hero">
         <div className="treatment-container">
           <nav className="treatment-breadcrumb" aria-label="Breadcrumb">
@@ -598,7 +598,7 @@ function Treatment() {
           </p>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
 

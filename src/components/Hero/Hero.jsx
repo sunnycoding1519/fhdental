@@ -17,9 +17,9 @@ import { motion } from "framer-motion";
 
 import "./Hero.css";
 
-import heroImage from "../../assets/images/gallery/fh-clinic-reception.png";
-import doctor2 from "../../assets/images/doctor2.jpg";
-import directorImage from "../../assets/images/doctor2.jpg";
+const heroImage = "/hero-home.webp";
+import doctor2 from "../../assets/images/doctor2.webp";
+import directorImage from "../../assets/images/doctor2.webp";
 
 import ClinicGallery from "../ClinicGallery/ClinicGallery";
 
@@ -516,24 +516,93 @@ function Hero() {
               </Link>
             </article>
 
-            {/* RESTORATIVE DENTISTRY */}
+            {/* FULL MOUTH REHABILITATION */}
 
             <article className="treatment-card">
               <div className="treatment-icon">
                 <FaTooth />
               </div>
 
-              <h3>Restorative Dentistry</h3>
+              <h3>Full Mouth Rehabilitation</h3>
 
               <p>
-                Personalized restorative care to help improve
-                damaged or missing teeth while supporting oral
-                function and aesthetics.
+                Comprehensive treatment planning for patients
+                who may need multiple restorative procedures to
+                support oral function and smile health.
               </p>
 
               <Link
-                to="/services"
-                aria-label="Learn more about restorative dentistry"
+                to="/treatments/full-mouth-rehabilitation-jamshedpur"
+                aria-label="Learn more about full mouth rehabilitation in Jamshedpur"
+              >
+                Learn More
+                <FaArrowRight />
+              </Link>
+            </article>
+
+            {/* GENERAL DENTAL CARE */}
+
+            <article className="treatment-card">
+              <div className="treatment-icon">
+                <FaClinicMedical />
+              </div>
+
+              <h3>General Dental Care</h3>
+
+              <p>
+                Routine dental check-ups, preventive care and
+                consultations to help maintain your oral health.
+              </p>
+
+              <Link
+                to="/treatments/general-dental-care-jamshedpur"
+                aria-label="Learn more about general dental care in Jamshedpur"
+              >
+                Learn More
+                <FaArrowRight />
+              </Link>
+            </article>
+
+            {/* DENTAL FILLINGS */}
+
+            <article className="treatment-card">
+              <div className="treatment-icon">
+                <FaTooth />
+              </div>
+
+              <h3>Dental Fillings</h3>
+
+              <p>
+                Treatment options to restore teeth affected by
+                cavities or selected forms of tooth damage.
+              </p>
+
+              <Link
+                to="/treatments/dental-fillings-jamshedpur"
+                aria-label="Learn more about dental fillings in Jamshedpur"
+              >
+                Learn More
+                <FaArrowRight />
+              </Link>
+            </article>
+
+            {/* COSMETIC DENTISTRY */}
+
+            <article className="treatment-card">
+              <div className="treatment-icon">
+                <FaMagic />
+              </div>
+
+              <h3>Cosmetic Dentistry</h3>
+
+              <p>
+                Cosmetic treatment options planned around
+                individual smile goals and dental needs.
+              </p>
+
+              <Link
+                to="/treatments/cosmetic-dentistry-jamshedpur"
+                aria-label="Learn more about cosmetic dentistry in Jamshedpur"
               >
                 Learn More
                 <FaArrowRight />

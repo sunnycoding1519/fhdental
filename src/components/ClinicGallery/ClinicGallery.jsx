@@ -2,15 +2,15 @@
 import { useEffect, useState } from "react";
 import "./ClinicGallery.css";
 
-import treatment1 from "../../assets/images/gallery/clinic-treatment-room-01.png";
-import treatment2 from "../../assets/images/gallery/clinic-treatment-room-02.png";
-import treatment3 from "../../assets/images/gallery/clinic-treatment-room-03.png";
-import treatment4 from "../../assets/images/gallery/clinic-treatment-room-04.png";
+import treatment1 from "../../assets/images/gallery/clinic-treatment-room-01.webp";
+import treatment2 from "../../assets/images/gallery/clinic-treatment-room-02.webp";
+import treatment3 from "../../assets/images/gallery/clinic-treatment-room-03.webp";
+import treatment4 from "../../assets/images/gallery/clinic-treatment-room-04.webp";
 
-import reception from "../../assets/images/gallery/fh-clinic-reception.png";
-import branding from "../../assets/images/gallery/fh-reception-branding.png";
-import brandingExisting from "../../assets/images/gallery/fh-reception-branding-existing.png";
-import lounge from "../../assets/images/gallery/fh-clinic-waiting-lounge.png";
+import reception from "../../assets/images/gallery/fh-clinic-reception.webp";
+import branding from "../../assets/images/gallery/fh-reception-branding.webp";
+import brandingExisting from "../../assets/images/gallery/fh-reception-branding-existing.webp";
+import lounge from "../../assets/images/gallery/fh-clinic-waiting-lounge.webp";
 
 /* =========================================
    GALLERY IMAGES

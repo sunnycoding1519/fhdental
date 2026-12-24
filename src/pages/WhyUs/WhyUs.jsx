@@ -13,10 +13,10 @@ import {
 
 import "./WhyUs.css";
 
-import aboutHero from "../../assets/images/gallery/fh-reception-branding.png";
-import storyImage from "../../assets/images/gallery/fh-clinic-reception.png";
-import doctor1 from "../../assets/images/doctor1.jpg";
-import doctor2 from "../../assets/images/doctor2.jpg";
+import aboutHero from "../../assets/images/gallery/fh-reception-branding.webp";
+import storyImage from "../../assets/images/gallery/fh-clinic-reception.webp";
+import doctor1 from "../../assets/images/doctor1.webp";
+import doctor2 from "../../assets/images/doctor2.webp";
 
 export default function WhyUs() {
   return (

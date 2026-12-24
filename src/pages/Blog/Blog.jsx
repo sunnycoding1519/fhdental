@@ -9,13 +9,13 @@ import {
   FaSearch,
 } from "react-icons/fa";
 
-import clinicReceptionImage from "../../assets/images/gallery/fh-clinic-reception.png";
-import clearAlignersImage from "../../assets/images/blog/Clear Aligners vs Braces.jpeg";
-import dentalImplantsImage from "../../assets/images/blog/Dental Implants.jpeg";
-import rootCanalImage from "../../assets/images/blog/Root Canal.jpeg";
-import regularCheckupImage from "../../assets/images/blog/Regular Dental CheckUp.jpeg";
-import teethWhiteningImage from "../../assets/images/blog/Teeth Whitening.jpeg";
-import fullMouthRehabilitationImage from "../../assets/images/blog/Full Mouth Rehabitation.jpeg";
+import clinicReceptionImage from "../../assets/images/gallery/fh-clinic-reception.webp";
+import clearAlignersImage from "../../assets/images/blog/Clear Aligners vs Braces.webp";
+import dentalImplantsImage from "../../assets/images/blog/Dental Implants.webp";
+import rootCanalImage from "../../assets/images/blog/Root Canal.webp";
+import regularCheckupImage from "../../assets/images/blog/Regular Dental CheckUp.webp";
+import teethWhiteningImage from "../../assets/images/blog/Teeth Whitening.webp";
+import fullMouthRehabilitationImage from "../../assets/images/blog/Full Mouth Rehabitation.webp";
 
 import "./Blog.css";
 
@@ -125,7 +125,7 @@ function Blog() {
   );
 
   return (
-    <main className="blog-page">
+    <div className="blog-page">
       {/* BLOG HERO */}
       <section
         className="blog-hero"
@@ -366,7 +366,7 @@ function Blog() {
           </a>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
 

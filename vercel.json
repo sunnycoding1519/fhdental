@@ -1,8 +1,139 @@
 {
+  "redirects": [
+    {
+      "source": "/WhyUs",
+      "destination": "/about",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/about",
       "destination": "/index.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/doctor",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/treatments/dental-implants-jamshedpur",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/treatments/clear-aligners-jamshedpur",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/treatments/dental-braces-jamshedpur",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/treatments/general-dental-care-jamshedpur",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/treatments/full-mouth-rehabilitation-jamshedpur",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/treatments/dental-fillings-jamshedpur",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/treatments/cosmetic-dentistry-jamshedpur",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/treatments/dental-veneers-jamshedpur",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/treatments/smile-makeover-jamshedpur",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/treatments/teeth-whitening-jamshedpur",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/treatments/root-canal-treatment-jamshedpur",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog/clear-aligners-vs-braces",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog/dental-implants-guide",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog/root-canal-treatment-guide",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog/importance-of-regular-dental-checkups",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog/professional-teeth-whitening-guide",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog/full-mouth-rehabilitation-guide",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }

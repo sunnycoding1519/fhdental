@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import { NavLink, Link, useLocation, useNavigate } from "react-router-dom";
 import {
@@ -9,29 +8,29 @@ import {
 } from "react-icons/fa";
 
 import "./Navbar.css";
-import logo from "../../assets/images/logooo.png";
+import logo from "../../assets/images/logooo.webp";
 
 const treatmentGroups = [
   {
     title: "General Dental Care",
     items: [
-      { name: "General Dental Check-up", path: "/services" },
-      { name: "Dental Consultation", path: "/services" },
-      { name: "Teeth Cleaning & Polishing", path: "/services" },
-      { name: "Gum Disease Treatment", path: "/services" },
-      { name: "Toothache & Sensitivity Treatment", path: "/services" },
-      { name: "Preventive Dental Care", path: "/services" },
+      { name: "General Dental Check-up", path: "/treatments/general-dental-care-jamshedpur" },
+      { name: "Dental Consultation", path: "/treatments/general-dental-care-jamshedpur" },
+      { name: "Teeth Cleaning & Polishing", path: "/treatments/general-dental-care-jamshedpur" },
+      { name: "Gum Disease Treatment", path: "/treatments/general-dental-care-jamshedpur" },
+      { name: "Toothache & Sensitivity Treatment", path: "/treatments/general-dental-care-jamshedpur" },
+      { name: "Preventive Dental Care", path: "/treatments/general-dental-care-jamshedpur" },
     ],
   },
   {
     title: "Dental Restoration & Rehabilitation",
     items: [
-      { name: "Full Mouth Rehabilitation", path: "/services" },
-      { name: "Dental Fillings", path: "/services" },
-      { name: "Dental Crowns & Bridges", path: "/services" },
-      { name: "Tooth Restoration", path: "/services" },
-      { name: "Dentures", path: "/services" },
-      { name: "Tooth Replacement", path: "/services" },
+      { name: "Full Mouth Rehabilitation", path: "/treatments/full-mouth-rehabilitation-jamshedpur" },
+      { name: "Dental Fillings", path: "/treatments/dental-fillings-jamshedpur" },
+      { name: "Dental Crowns & Bridges", path: "/treatments/full-mouth-rehabilitation-jamshedpur" },
+      { name: "Tooth Restoration", path: "/treatments/full-mouth-rehabilitation-jamshedpur" },
+      { name: "Dentures", path: "/treatments/dental-implants-jamshedpur" },
+      { name: "Tooth Replacement", path: "/treatments/dental-implants-jamshedpur" },
     ],
   },
   {
@@ -67,7 +66,7 @@ const treatmentGroups = [
     items: [
       { name: "Root Canal Treatment", path: "/treatments/root-canal-treatment-jamshedpur" },
       { name: "Re-root Canal Treatment", path: "/treatments/root-canal-treatment-jamshedpur" },
-      { name: "Broken or Chipped Tooth Treatment", path: "/services" },
+      { name: "Broken or Chipped Tooth Treatment", path: "/treatments/dental-fillings-jamshedpur" },
     ],
   },
   {
@@ -192,7 +191,6 @@ function Navbar() {
               Services
             </NavLink>
 
-            {/* Treatments Dropdown */}
             <div
               className={`treatment-nav ${
                 treatmentOpen ? "treatment-open" : ""
@@ -246,16 +244,15 @@ function Navbar() {
             <NavLink to="/doctor" onClick={closeMenu}>
               Doctors
             </NavLink>
-            <NavLink to="/faq" onClick={closeMenu}>
-  FAQs
-</NavLink>
 
-            {/* Blog */}
+            <NavLink to="/faq" onClick={closeMenu}>
+              FAQs
+            </NavLink>
+
             <NavLink to="/blog" onClick={closeMenu}>
               Blog
             </NavLink>
 
-            {/* Gallery */}
             <a
               href="/#gallery"
               className={galleryActive ? "gallery-active" : ""}
@@ -268,7 +265,6 @@ function Navbar() {
               Contact
             </NavLink>
 
-            {/* Mobile Appointment Button */}
             <a
               href={whatsappLink}
               target="_blank"
@@ -282,7 +278,6 @@ function Navbar() {
           </nav>
 
           <div className="nav-right">
-            {/* Desktop Appointment Button */}
             <a
               href={whatsappLink}
               target="_blank"
