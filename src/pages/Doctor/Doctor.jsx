@@ -2,11 +2,11 @@
 import { Link } from "react-router-dom";
 import "./Doctor.css";
 
-import heroImage from "../../assets/images/gallery/fh-reception-branding.png";
-import doctor1 from "../../assets/images/doctor1.jpg";
-import doctor2 from "../../assets/images/doctor2.jpg";
-import drVasan from "../../assets/images/Dr. Vasan Orthodontist.jpg";
-import drDutta from "../../assets/images/dr_dutta_.jpg";
+import heroImage from "../../assets/images/gallery/fh-reception-branding.webp";
+import doctor1 from "../../assets/images/doctor1.webp";
+import doctor2 from "../../assets/images/doctor2.webp";
+import drVasan from "../../assets/images/Dr. Vasan Orthodontist.webp";
+import drDutta from "../../assets/images/dr_dutta_.webp";
 
 import {
   FaAward,

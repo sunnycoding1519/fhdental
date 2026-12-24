@@ -1,5 +1,5 @@
 
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate, Link } from "react-router-dom";
 
 import Navbar from "./components/Navbar/Navbar";
 import Footer from "./components/Footer/Footer";
@@ -20,14 +20,30 @@ import Treatment from "./pages/Treatment/Treatment";
 import Blog from "./pages/Blog/Blog";
 import BlogPost from "./pages/Blog/BlogPost";
 
+function NotFound() {
+  return (
+    <section className="container" style={{ padding: "100px 0", minHeight: "50vh" }}>
+      <h1>Page Not Found</h1>
+      <p style={{ margin: "16px 0 24px" }}>
+        The page you are looking for may have moved or is no longer available.
+      </p>
+      <Link to="/" style={{ color: "#9b762b", textDecoration: "underline" }}>
+        Return to the homepage
+      </Link>
+    </section>
+  );
+}
+
 function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
 
       <SEO />
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <Navbar />
 
+      <main id="main-content" className="site-main" tabIndex="-1">
       <Routes>
         {/* Main Pages */}
         <Route path="/" element={<Home />} />
@@ -51,9 +67,10 @@ function App() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/:slug" element={<BlogPost />} />
 
-        {/* Redirect unknown URLs */}
-        <Route path="*" element={<Navigate to="/" replace />} />
+        {/* Unknown URLs display a not-found page instead of redirecting to Home */}
+        <Route path="*" element={<NotFound />} />
       </Routes>
+      </main>
 
       <Footer />
       <FloatingButtons />

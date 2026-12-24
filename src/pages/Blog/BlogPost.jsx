@@ -9,12 +9,12 @@ import {
   FaWhatsapp,
 } from "react-icons/fa";
 
-import clearAlignersImage from "../../assets/images/blog/Clear Aligners vs Braces.jpeg";
-import dentalImplantsImage from "../../assets/images/blog/Dental Implants.jpeg";
-import rootCanalImage from "../../assets/images/blog/Root Canal.jpeg";
-import regularCheckupImage from "../../assets/images/blog/Regular Dental CheckUp.jpeg";
-import teethWhiteningImage from "../../assets/images/blog/Teeth Whitening.jpeg";
-import fullMouthRehabilitationImage from "../../assets/images/blog/Full Mouth Rehabitation.jpeg";
+import clearAlignersImage from "../../assets/images/blog/Clear Aligners vs Braces.webp";
+import dentalImplantsImage from "../../assets/images/blog/Dental Implants.webp";
+import rootCanalImage from "../../assets/images/blog/Root Canal.webp";
+import regularCheckupImage from "../../assets/images/blog/Regular Dental CheckUp.webp";
+import teethWhiteningImage from "../../assets/images/blog/Teeth Whitening.webp";
+import fullMouthRehabilitationImage from "../../assets/images/blog/Full Mouth Rehabitation.webp";
 
 import "./BlogPost.css";
 
@@ -341,7 +341,7 @@ function BlogPost() {
   }
 
   return (
-    <main className="blog-post-page">
+    <div className="blog-post-page">
       <div className="blog-post-container">
         {/* BACK NAVIGATION */}
         <Link to="/blog" className="blog-post-back">
@@ -471,7 +471,7 @@ function BlogPost() {
           </Link>
         </div>
       </div>
-    </main>
+    </div>
   );
 }
 

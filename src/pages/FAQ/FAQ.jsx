@@ -1,5 +1,5 @@
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   FaPlus,
   FaMinus,
@@ -73,6 +73,29 @@ const faqData = [
 
 function FAQ() {
   const [active, setActive] = useState(null);
+
+  useEffect(() => {
+    const schemaId = "fh-faq-schema";
+    document.getElementById(schemaId)?.remove();
+
+    const schema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqData.map(({ question, answer }) => ({
+        "@type": "Question",
+        "name": question,
+        "acceptedAnswer": { "@type": "Answer", "text": answer },
+      })),
+    };
+
+    const script = document.createElement("script");
+    script.id = schemaId;
+    script.type = "application/ld+json";
+    script.textContent = JSON.stringify(schema);
+    document.head.appendChild(script);
+
+    return () => script.remove();
+  }, []);
 
   const toggleFAQ = (index) => {
     setActive((current) => current === index ? null : index);

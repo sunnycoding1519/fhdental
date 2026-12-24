@@ -1,4 +1,3 @@
-
 /* =========================================================
    F&H ALIGNERS & IMPLANT DENTAL CLINIC
    PREMIUM SERVICES PAGE
@@ -1857,4 +1856,158 @@
   opacity: 1 !important;
   visibility: visible !important;
   -webkit-text-fill-color: #55534e;
+}/* =========================================
+   DOCTOR IMAGE FRAME FIX
+========================================= */
+
+.services-page .doctor-image {
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+  border-radius: 24px;
+  position: relative;
+}
+
+.services-page .doctor-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+/* Dr. Fida */
+.services-page .doctor-image .doctor-photo--fida {
+  object-position: 85% center;
+}
+
+/* Dr. Hazra */
+.services-page .doctor-image .doctor-photo--hazra {
+  object-position: 80% center;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .services-page .doctor-image {
+    height: 440px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .services-page .doctor-image {
+    height: 400px;
+    max-width: 100%;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 540px) {
+  .services-page .doctor-image {
+    height: 360px;
+    border-radius: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .services-page .doctor-image {
+    height: 320px;
+  }
+}
+
+/* =========================================================
+   SERVICES PAGE — DOCTOR IMAGE RESPONSIVE FIX
+   Reference: Doctors page responsive image layout
+   Preserve complete photographs, including award presenters.
+========================================================= */
+
+.services-page .doctor-image {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #171814;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mobile and tablet image frame */
+
+@media (max-width: 767px) {
+
+  .services-page .doctor-image-wrapper {
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .services-page .doctor-image {
+    width: 100%;
+    height: 390px !important;
+    min-height: 390px;
+    padding: 14px;
+    overflow: hidden;
+    background: #171814;
+    border-radius: 12px;
+  }
+
+  /* Show the complete original photograph */
+
+  .services-page .doctor-image img {
+    position: relative;
+    inset: auto;
+    display: block;
+
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: contain !important;
+    object-position: center center !important;
+
+    border-radius: 5px;
+    transform: none !important;
+  }
+
+  /* Dr. Fida — preserve both people in the photograph */
+
+  .services-page .doctor-image img.doctor-photo--fida {
+    object-fit: contain !important;
+    object-position: center center !important;
+  }
+
+  /* Dr. Hazra — preserve the complete landscape photograph */
+
+  .services-page .doctor-image img.doctor-photo--hazra {
+    object-fit: contain !important;
+    object-position: center center !important;
+  }
+
+  /* Prevent hover zoom on mobile */
+
+  .services-page .doctor-image:hover img {
+    transform: none !important;
+  }
+
+}
+
+/* Smaller mobile screens */
+
+@media (max-width: 480px) {
+
+  .services-page .doctor-image {
+    height: 350px !important;
+    min-height: 350px;
+  }
+
+}
+
+@media (max-width: 360px) {
+
+  .services-page .doctor-image {
+    height: 310px !important;
+    min-height: 310px;
+  }
+
 }

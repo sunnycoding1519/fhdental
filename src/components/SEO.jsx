@@ -4,13 +4,13 @@ import { useLocation } from "react-router-dom";
 
 const SITE_URL = "https://www.fhalignersanddentalclinic.com";
 
-const OG_IMAGE = `${SITE_URL}/fh-clinic-reception.png`;
+const OG_IMAGE = `${SITE_URL}/fh-clinic-reception.webp`;
 
 const defaultSEO = {
   title:
     "Best Dental Clinic in Jamshedpur | F&H Aligners & Implant Dental Clinic",
   description:
-    "F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur offers dental implants, Invisalign, clear aligners, braces and cosmetic dentistry.",
+    "F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur offers dental implants, Invisalign, clear aligners, braces and cosmetic dental consultations.",
 };
 
 const pageSEO = {
@@ -18,7 +18,7 @@ const pageSEO = {
     title:
       "Best Dental Clinic in Jamshedpur | F&H Aligners & Implant Dental Clinic",
     description:
-      "F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur offers dental implants, Invisalign, clear aligners, braces and cosmetic dentistry.",
+      "F&H Aligners & Implant Dental Clinic in Bistupur, Jamshedpur offers dental implants, Invisalign, clear aligners, braces and cosmetic dental consultations.",
   },
 
   "/about": {

@@ -1,7 +1,7 @@
 
 import "./Contact.css";
 
-import heroImage from "../../assets/images/gallery/fh-reception-branding.png";
+import heroImage from "../../assets/images/gallery/fh-reception-branding.webp";
 
 import {
   FaMapMarkerAlt,
